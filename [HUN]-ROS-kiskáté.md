@@ -66,6 +66,8 @@ catkin clean
 ```
 
 # Munkaterületek source fájljai
+Forrás: http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment
+
 Kissé nehezebben megfogható fogalom az elérési útvonalak meghatározása munkaterületenként. A munkaterületek fordítást követően egy __setup.bash__ szkriptfájlt hoznak létre a devel v. install mappában. A szkriptfájl megfelelő meghívása beállít egy terminált a következő paranccsal:
 ```bash
 source ~/catkin_ws/devel/setup.bash
@@ -76,7 +78,7 @@ A __setup.bash__ a következőket tartalmazza:
   - Ez értelemszerűen azt jelenti, hogy ha a fordítást követően egy új csomagot adunk a munkaterülethez, akkor annak lefordítása szükséges és a szkriptfájlok újboli betöltése szükséges.
 
 Amennyiben egy munkaterület sokszor használatos, a .bashrc fájlba exportálható a futtatást eszközölő parancs. Ez megtehető egy szövegszerkesztő használatával, vagy a következő parancs meghívásával:
-```
+```bash
 echo "source ~/catkin_ws/devel/setup.bash" >> ~/.bashrc
 ```
 Ez a ~/.bashrc fájl végére fogja szúrni a megfelelő sort. Ez azért hasznos, mert így minden új terminál megnyitásakor végrehajtódik a .bashrc tartalma, így meghívódik a jelzett parancs is.
@@ -101,11 +103,11 @@ Tegyük fel, hogy elromlott az elérési útvonalak kezelése. Az eredeti ROS-en
 - Egy munkaterület, ahol a tényleges munkát végezzük (~/catkin_ws)
 
 Először kezdjük az alapértékekre való visszaállítást:
-```
+```bash
 source /opt/ros/melodic/setup.bash
 ```
 Ezután tisztítsuk és fordítsuk le újra a __gazebo_ws__ munkaterületet:
-```
+```bash
 cd ~/gazebo_ws
 catkin clean
 catkin build
@@ -113,7 +115,7 @@ source ~/gazebo_ws/devel/setup.bash
 ```
 
 Autoware.AI esetén töröljük az __install__, __build__ és __logs__ mappákat. Fordítsuk újra az Autoware.AI-t. Miután ez megtörtént, hívjuk meg ennek a beállító fájlját:
-```
+```bash
 source ~/autoware.ai/install/setup.bash
 ```
 
@@ -125,7 +127,7 @@ source ~/jkk_ws/devel/setup.bash
 ```
 
 A beállítófájlokat ezt követően eltárolhatjuk a .bashrc fájlunkban. Hasonlítsuk össze a saját fájlunkat:
-```
+```bash
 source /opt/ros/melodic/setup.bash
 source ~/autoware.ai/install/setup.bash
 source ~/gazebo_ws/devel/setup.bash
