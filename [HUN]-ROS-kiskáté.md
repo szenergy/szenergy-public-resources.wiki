@@ -2,7 +2,7 @@
 
 - [ROS workspace felépítése](#ros-workspace-felépítése)
 - [Munkaterületek source fájljainak hanszálata](#munkaterületek-source-fájljai)
-  - [Belépési útvonalak problémájának feloldása](#probléma:-munkaterületek-sorrendje)
+  - [Belépési útvonalak problémájának feloldása](#Probléma-a-munkaterületek-beállításával)
 
 # ROS workspace felépítése (#ros-ws-structure)
 Fő forrás: http://wiki.ros.org/catkin/Tutorials/create_a_workspace
@@ -81,7 +81,7 @@ echo "source ~/catkin_ws/devel/setup.bash" >> ~/.bashrc
 ```
 Ez a ~/.bashrc fájl végére fogja szúrni a megfelelő sort. Ez azért hasznos, mert így minden új terminál megnyitásakor végrehajtódik a .bashrc tartalma, így meghívódik a jelzett parancs is.
 
-## Probléma: munkaterületek sorrendje
+## Probléma a munkaterületek beállításával
 Alapvetően egy munkaterület fordításakor az éppen használt elérési útvonalakat és belépési pontokat használja fel. Ez egyetlen munkaterület esetén az alap ROS környezet elérési útvonalait és belépési pontjait jelenti (vagyis az __/opt/ros/melodic/share/__ és __/opt/ros/melodic/lib/__ mappa tartalmát, amit az __/opt/ros/melodic/setup.bash__ meghívásával aktiválhatunk).
 
 Amennyiben egyszerre több workspace-t használunk előfordulhat, hogy egy csomagot nem érünk el. Ennek feloldására több stratégia használható:
