@@ -15,7 +15,7 @@ std_msgs/Header header
 float64 linear_velocity
 float64 wheel_angle
 ```
-Ahol az időbélyegre a ```header.stamp``` mezővel hivatkozhatunk. Az időbélyeg megválasztása esettől függően különböző módon alakulhat:
+Az időbélyegre a generált üzenetben a ```header.stamp``` mezővel hivatkozhatunk a programkódban. Az időbélyeg megválasztása esettől függően különböző módon alakulhat:
 - Az időbélyeg a bejövő szenzoradathoz köthető időbélyeg (pl. a LIDAR által visszaadott üzenet időbélyege). Ezzel visszakövethető mikor keletkezett a feldolgozandó adat, de szenzorfúzió esetén meg kell választani a referencia forrást.
 - Legkényelmesebb nyilván a feldolgozás időpontját megadni, de ez csökkenti a nyomonkövethetőségét a feldolgozásnak.
 # Timer használata
