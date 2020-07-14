@@ -18,7 +18,7 @@ float64 wheel_angle
 Az időbélyegre a generált üzenetben a ```header.stamp``` mezővel hivatkozhatunk a programkódban. Az időbélyeg megválasztása esettől függően különböző módon alakulhat:
 - Az időbélyeg a bejövő szenzoradathoz köthető időbélyeg (pl. a LIDAR által visszaadott üzenet időbélyege). Ezzel visszakövethető mikor keletkezett a feldolgozandó adat, de szenzorfúzió esetén meg kell választani a referencia forrást.
 - Legkényelmesebb nyilván a feldolgozás időpontját megadni, de ez csökkenti a nyomonkövethetőségét a feldolgozásnak.
-# Timer használata
+## Timer használata
 ROS programoknál visszatérő mintázat, hogy amikor ROS-el dolgozunk a folytonos feldolgozást a következőképpen oldjuk meg:
 ```c++
 ...
