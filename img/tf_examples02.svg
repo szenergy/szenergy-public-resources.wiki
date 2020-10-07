@@ -5562,17 +5562,17 @@
 </g>
 <g>
 	<g>
-		<line class="st4" x1="127" y1="158.5" x2="216.3" y2="202.8"/>
+		<line class="st4" x1="132.4" y1="159.2" x2="219.2" y2="204.3"/>
 		<g>
-			<polygon class="st5" points="214.7,204.6 219.2,204.3 216.7,200.5 			"/>
+			<polygon class="st5" points="131.9,161.5 129.5,157.7 134,157.5 			"/>
 		</g>
 	</g>
 </g>
 <g>
 	<g>
-		<line class="st4" x1="165.3" y1="227.7" x2="126.2" y2="162.3"/>
+		<line class="st4" x1="163.7" y1="224.9" x2="124.5" y2="159.5"/>
 		<g>
-			<polygon class="st5" points="128.4,161.7 124.5,159.5 124.6,164 			"/>
+			<polygon class="st5" points="165.3,223.2 165.3,227.7 161.4,225.5 			"/>
 		</g>
 	</g>
 </g>
@@ -5586,17 +5586,17 @@
 </g>
 <g>
 	<g>
-		<line class="st4" x1="54.6" y1="339.8" x2="162.7" y2="231.6"/>
+		<line class="st4" x1="60" y1="334.3" x2="165" y2="229.3"/>
 		<g>
-			<polygon class="st5" points="163.8,233.7 165,229.3 160.7,230.5 			"/>
+			<polygon class="st5" points="62.1,335.4 57.7,336.6 58.9,332.2 			"/>
 		</g>
 	</g>
 </g>
-<text transform="matrix(1 0 0 1 102 358.9385)" class="st7 st8 st9">X</text>
-<text transform="matrix(1 0 0 1 37 289.6885)" class="st2 st8 st9">Y</text>
+<text transform="matrix(1 0 0 1 131.5 359.4385)" class="st7 st8 st9">X</text>
+<text transform="matrix(1 0 0 1 32.5 272.1885)" class="st2 st8 st9">Y</text>
 <circle class="st10" cx="54.5" cy="340.3" r="3.8"/>
 <text transform="matrix(1 0 0 1 39.25 347.1885)" class="st10 st8 st9">Z</text>
-<text transform="matrix(1 0 0 1 57.5 360.2718)" class="st8 st9">map</text>
+<text transform="matrix(1 0 0 1 64 355.7718)" class="st8 st9">map</text>
 <g>
 	<g>
 		<line class="st1" x1="166.6" y1="228.7" x2="188.6" y2="206.7"/>
