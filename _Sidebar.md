@@ -1,9 +1,15 @@
-English :uk:
+English
 - [Wiki home](https://github.com/szenergy/szenergy-public-resources/wiki)
+- [Xavier installation](https://github.com/szenergy/szenergy-public-resources/wiki/%5BENG%5D-Installation-of-Autoware-1.13-on-Xavier-AGX)
+- [Startup Nissan Leaf](https://github.com/szenergy/szenergy-public-resources/wiki/%5BENG%5D-Basic-startup-for-dummies)
 
-Hungarian :hungary:
+Hungarian
 - [Wiki home](https://github.com/szenergy/szenergy-public-resources/wiki)
 - [Transforms, frames](https://github.com/szenergy/szenergy-public-resources/wiki/%5BHUN%5D-TF) 
+- [Boot, systemd](https://github.com/szenergy/szenergy-public-resources/wiki/%5BHUN%5D-Boot-auto-start-systemd-vel)
+- [Diagnostics](https://github.com/szenergy/szenergy-public-resources/wiki/%5BHUN%5D-Diagnosztika)
+- [NDT basics](https://github.com/szenergy/szenergy-public-resources/wiki/%5BHUN%5D-NDT-Kisokos)
+- [NDT comparison](https://github.com/szenergy/szenergy-public-resources/wiki/%5BHUN%5D-NDT-különböző-módszerek-összehasonlítása)
 
 Sensor sets: 
 - [`2020.A`](https://github.com/szenergy/szenergy-public-resources/wiki/%5BHUN%5D-sensorset2020.A) (current)
