@@ -18,6 +18,7 @@ The wiki is bilingual, if a wiki page is especially english :uk: `[ENG]` or  hun
 ### How to
 - [Xavier installation](https://github.com/szenergy/szenergy-public-resources/wiki/%5BENG%5D-Installation-of-Autoware-1.13-on-Xavier-AGX) `[ENG]`
 - [Boot, systemd](https://github.com/szenergy/szenergy-public-resources/wiki/%5BHUN%5D-Boot-auto-start-systemd-vel) `[HUN]`
+- [SSH login without password](https://github.com/szenergy/szenergy-public-resources/wiki/%5BHUN%5D-SSH-no-password) `[HUN]`
 
 ### Technical notes
 - [NDT basics](https://github.com/szenergy/szenergy-public-resources/wiki/%5BHUN%5D-NDT-Kisokos) `[HUN]`
