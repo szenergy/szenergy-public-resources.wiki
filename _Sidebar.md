@@ -11,7 +11,7 @@ Hungarian
 - [NDT basics](https://github.com/szenergy/szenergy-public-resources/wiki/%5BHUN%5D-NDT-Kisokos)
 - [NDT comparison](https://github.com/szenergy/szenergy-public-resources/wiki/%5BHUN%5D-NDT-különböző-módszerek-összehasonlítása)
 
-[Sensor sets]((https://github.com/szenergy/szenergy-public-resources/wiki/%5BHUN%5D-sensorset)): 
+[Sensor sets](https://github.com/szenergy/szenergy-public-resources/wiki/%5BHUN%5D-sensorset): 
 - [`2020.A`](https://github.com/szenergy/szenergy-public-resources/wiki/%5BHUN%5D-sensorset2020.A) (current)
 - [`2020.S`](https://github.com/szenergy/szenergy-public-resources/wiki/%5BHUN%5D-sensorset2020.S) (current)
 - [`2019.A`](https://github.com/szenergy/szenergy-public-resources/wiki/%5BHUN%5D-sensorset2019.A) 
