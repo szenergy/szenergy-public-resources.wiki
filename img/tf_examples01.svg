@@ -87,7 +87,7 @@
 <ellipse class="st3" cx="232.7" cy="225.6" rx="32.5" ry="17.8"/>
 <text transform="matrix(1 0 0 1 165.0193 263.9152)" class="st1 st4">sensor_a</text>
 <ellipse class="st3" cx="184.6" cy="262" rx="24.4" ry="10.3"/>
-<text transform="matrix(1 0 0 1 214.7693 267.4152)" class="st1 st4">sensor_a</text>
+<text transform="matrix(1 0 0 1 214.7693 267.4152)" class="st1 st4">sensor_b</text>
 <ellipse class="st3" cx="234.4" cy="265.5" rx="24.4" ry="10.3"/>
 <text transform="matrix(1 0 0 1 269.1443 262.9152)" class="st1 st4">...</text>
 <ellipse class="st3" cx="272.3" cy="261.5" rx="8.5" ry="6.8"/>

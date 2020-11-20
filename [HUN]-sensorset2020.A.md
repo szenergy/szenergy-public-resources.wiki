@@ -13,3 +13,4 @@ Szenzorok:
 |GPS|NovAtel PW7720E1-DDD-RZN-TBE-P1|1|
 
 ![img](img/2020.A.01.svg)
+![img](img/2020.A.02.svg)
