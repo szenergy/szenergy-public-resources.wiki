@@ -12,8 +12,6 @@ A CUDA Toolkit (3) telepítése igényli a CUDA Drivert (2) ami az Nvidia Driver
 
 _A letölthető csomag tartalmaz egy drivert, ami kompatibilis a toolkittel, de ha külön telepítünk drivert lehet frisebb változat is._
 
-***
-
 ## Letöltés és telepítés
 
 A csomagokat innen lehet letölteni (Latest Release & Archive): [CUDA archive](https://developer.nvidia.com/cuda-toolkit-archive)
