@@ -51,7 +51,6 @@ Nvidia és Cuda Driver( itt jelezve lesz egy CUDA version ami sokszor magasabb (
 CUDA Toolkit (a release száma a fontos): `nvcc --version`
 
 ## Egyéb
-A telepítések után 
 
 Néha szükséges feketelistázni az Ubuntu alapértelmezett Nouveau driverét. Ezt az alábbi link alapján lehet megtenni:
 https://linuxconfig.org/how-to-disable-nouveau-nvidia-driver-on-ubuntu-18-04-bionic-beaver-linux  
