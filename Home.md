@@ -14,6 +14,7 @@ The wiki is bilingual, if a wiki page is especially english :uk: `[ENG]` or  hun
   - [`2019.B`](https://github.com/szenergy/szenergy-public-resources/wiki/%5BHUN%5D-sensorset2019.B)
 
 <img src="img/howto01.svg" width="280">
+(&copy; IKEA)
 
 ### How to
 - [Xavier installation](https://github.com/szenergy/szenergy-public-resources/wiki/%5BENG%5D-Installation-of-Autoware-1.13-on-Xavier-AGX) `[ENG]`
@@ -26,4 +27,3 @@ The wiki is bilingual, if a wiki page is especially english :uk: `[ENG]` or  hun
 
 
 
-(&copy; IKEA)
