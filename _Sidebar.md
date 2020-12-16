@@ -10,7 +10,7 @@ Hungarian
 - [Diagnostics](https://github.com/szenergy/szenergy-public-resources/wiki/%5BHUN%5D-Diagnosztika)
 - [NDT basics](https://github.com/szenergy/szenergy-public-resources/wiki/%5BHUN%5D-NDT-Kisokos)
 - [NDT comparison](https://github.com/szenergy/szenergy-public-resources/wiki/%5BHUN%5D-NDT-különböző-módszerek-összehasonlítása)
-- [CUDA telepítés](https://github.com/szenergy/szenergy-public-resources/wiki/%5BHUN%5D-CUDA-telepítés)
+- [CUDA install](https://github.com/szenergy/szenergy-public-resources/wiki/%5BHUN%5D-CUDA-telepítés)
 
 [Sensor sets](https://github.com/szenergy/szenergy-public-resources/wiki/%5BHUN%5D-sensorset): 
 - [`2020.A`](https://github.com/szenergy/szenergy-public-resources/wiki/%5BHUN%5D-sensorset2020.A) (current)
