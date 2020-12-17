@@ -16,7 +16,7 @@ _A letölthető csomag tartalmaz egy drivert, ami kompatibilis a toolkittel, de 
 
 A csomagokat innen lehet letölteni (Latest Release & Archive): [CUDA archive](https://developer.nvidia.com/cuda-toolkit-archive)
 
-Válasszuk ki a nekünk szükséges CUDA Toolkit verziószámot.
+Válasszuk ki a nekünk szükséges CUDA Toolkit verziószámot. (pl AutoWare és 18.04 esetén `10.0` https://gitlab.com/autowarefoundation/autoware.ai/autoware/-/wikis/Source-Build#requirements)
 
 Leggyakoribb opciók JKK-n belül miután kiválasztottuk a nekünk szükséges cuda toolkitet (egyénileg változhat): 
 _Linux --> x86/64 --> Ubuntu --> 18.04 --> deb(local)_
