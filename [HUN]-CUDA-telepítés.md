@@ -25,7 +25,7 @@ Kövessük az instrukcíókat egészen a következő parancsig (még használjuk
 `sudo apt-get update`
 
 Ezt a parancsot már NE használjuk:
-`sudo apt-get -y install cuda`
+~`sudo apt-get -y install cuda`~
 
 Helyette külön installáljuk először a drivert:
 `sudo apt-get -y install cuda-drivers`
