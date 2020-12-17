@@ -50,6 +50,15 @@ Nvidia és Cuda Driver( itt jelezve lesz egy CUDA version ami sokszor magasabb (
 
 CUDA Toolkit (a release száma a fontos): `nvcc --version`
 
+```cs
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2018 NVIDIA Corporation
+Built on Sat_Aug_25_21:08:01_CDT_2018
+Cuda compilation tools, release 10.0, V10.0.130
+
+```
+
+
 ## Egyéb
 
 Néha szükséges feketelistázni az Ubuntu alapértelmezett Nouveau driverét. Ezt az alábbi link alapján lehet megtenni:
