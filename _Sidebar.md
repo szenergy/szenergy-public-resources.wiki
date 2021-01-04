@@ -2,6 +2,7 @@ English
 - [Wiki home](https://github.com/szenergy/szenergy-public-resources/wiki)
 - [Xavier installation](https://github.com/szenergy/szenergy-public-resources/wiki/%5BENG%5D-Installation-of-Autoware-1.13-on-Xavier-AGX)
 - [Startup Nissan Leaf](https://github.com/szenergy/szenergy-public-resources/wiki/%5BENG%5D-Basic-startup-for-dummies)
+- [Debug ROS](https://github.com/szenergy/szenergy-public-resources/wiki/%5BENG%5D-Debug-ROS-node)
 
 Hungarian
 - [Wiki home](https://github.com/szenergy/szenergy-public-resources/wiki)
