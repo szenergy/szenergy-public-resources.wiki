@@ -62,4 +62,13 @@ Cuda compilation tools, release 10.0, V10.0.130
 ## Egyéb
 
 Néha szükséges feketelistázni az Ubuntu alapértelmezett Nouveau driverét. Ezt az alábbi link alapján lehet megtenni:
-https://linuxconfig.org/how-to-disable-nouveau-nvidia-driver-on-ubuntu-18-04-bionic-beaver-linux  
+https://linuxconfig.org/how-to-disable-nouveau-nvidia-driver-on-ubuntu-18-04-bionic-beaver-linux
+
+Autoware telepítésnél a bitbucket link nem létezik, helyette használjátok a gitlab linket
+
+```
+cd && wget https://gitlab.com/libeigen/eigen/-/archive/3.3.7/eigen-3.3.7.tar.gz
+mkdir eigen && tar --strip-components=1 -xzvf eigen-3.3.7.tar.gz -C eigen
+cd eigen && mkdir build && cd build && cmake .. && make && sudo make install
+cd && rm -rf eigen-3.3.7.tar.gz && rm -rf eigen
+```
