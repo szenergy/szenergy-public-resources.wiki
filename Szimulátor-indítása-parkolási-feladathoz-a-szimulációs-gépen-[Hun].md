@@ -9,7 +9,7 @@ Ebben a wikiben leírom azokat a parancsokat amelyek szükségesek a szimulátor
 Terminálban a következő parancsokat kell kiadni:
 *  ROS bridge tf és modell megjelenítéséhez:
 ```
-roslaunch lgsvl_nissanleaf_ros tf_model_bridge
+roslaunch lgsvl_nissanleaf_ros tf_model_bridge.launch
 ```
 * /scan topic indításához:
 ```
