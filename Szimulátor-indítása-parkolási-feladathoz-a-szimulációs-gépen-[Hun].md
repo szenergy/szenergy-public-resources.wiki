@@ -1,0 +1,29 @@
+Ebben a wikiben leírom azokat a parancsokat amelyek szükségesek a szimulátor elindításához!
+
+# Lgsvl Simulátor
+* A szimulátorban a használt Lidarok udp plugin alapján működnek, a szimulátorhoz használt jármű Json fájljában a lidar HostName  egyezen meg a wsl rendszer ip címével! 
+
+ A Json-nak így kell kinéznie: https://github.com/szenergy/nissanleaf-lgsvl/blob/main/NissanLeafSensorShell.json
+
+#  Terminál
+Terminálban a következő parancsokat kell kiadni:
+*  ROS bridge tf és modell megjelenítéséhez:
+```
+roslaunch lgsvl_nissanleaf_ros tf_model_bridge
+```
+* /scan topic indításához:
+```
+roslaunch velodyne_pointcloud VLP16_points.launch
+```
+* A célpont kijelöléséhez:
+```
+roslanch lidar2d park_goal.launch
+```
+* A trajektória tervezéshez:
+```
+rosrun JKK_project_framework_build_ver1_2 JKK_project_framework_build_ver1_2_node
+```
+* MPC indításához:
+```
+roslaunch lgsvl_nissanleaf_ros parking_challange.launch
+```
