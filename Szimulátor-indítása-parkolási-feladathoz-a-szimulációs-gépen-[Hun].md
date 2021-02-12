@@ -5,6 +5,8 @@ Ebben a wikiben leírom azokat a parancsokat amelyek szükségesek a szimulátor
 
  A Json-nak így kell kinéznie: https://github.com/szenergy/nissanleaf-lgsvl/blob/main/NissanLeafSensorShell.json
 
+Szintén a szimuláció indítása előtt a 'Simulations' alatt az beállítások / Maps&Vehicles alatt szintén állítsuk be az ip-címet!
+
 # rviz indításához:
 *Szükséges lehet inicializálni az x-displayt:*
 - start menü - XLaunch megnyitása
