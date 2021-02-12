@@ -6,7 +6,7 @@ Ebben a wikiben leírom azokat a parancsokat amelyek szükségesek a szimulátor
  A Json-nak így kell kinéznie: https://github.com/szenergy/nissanleaf-lgsvl/blob/main/NissanLeafSensorShell.json
 
 # rviz indításához:
-Szükséges lehet inicializálni az x-displayt:
+*Szükséges lehet inicializálni az x-displayt:*
 - start menü - XLaunch megnyitása
 - disable access control kiválasztása
 - configuráció: -ac -nowgl --> majd ok.
