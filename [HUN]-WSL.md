@@ -14,6 +14,11 @@ X11Forwarding yes
 X11DisplayOffset 10
 ```
 
+## Check and run OpenSSH
+`sudo service ssh --full-restart`
+`service ssh start`
+`service ssh start`
+
 ## .bashrc
 ```python
 #export PATH=$PATH:/usr/local/cuda-10.0/bin
