@@ -19,10 +19,9 @@ X11DisplayOffset 10
 #export PATH=$PATH:/usr/local/cuda-10.0/bin
 #export CUDADIR=/usr/local/cuda-10.0
 #export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/cuda-10.0/lib64
-#dinamikusan lekérdezi
-export DISPLAY=$(hostname -I | awk '{print $1}'):0
-#export DISPLAY=$(cat /etc/resolv.conf | grep nameserver | awk '{print $2}'):0
-#export DISPLAY=172.27.169.60:0
+#dinamikusan lekérdezi a windows oldalat
+export DISPLAY=$(cat /etc/resolv.conf | grep nameserver | awk '{print $2}'):0
+#export DISPLAY=172.17.25.1:0
 export XDG_RUNTIME_DIR=/home/he
 export RUNLEVEL=3
 export LIBGL_ALWAYS_INDIRECT=
