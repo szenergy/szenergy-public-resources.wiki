@@ -16,8 +16,10 @@ X11DisplayOffset 10
 
 ## Check and run OpenSSH
 `sudo service ssh --full-restart`
+
 `service ssh start`
-`service ssh start`
+
+`service ssh status`
 
 ## .bashrc
 ```python
