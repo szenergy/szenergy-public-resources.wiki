@@ -25,7 +25,7 @@ roslaunch velodyne_pointcloud VLP16_points.launch
 ```
 * A célpont kijelöléséhez:
 ```
-roslanch lidar2d park_goal.launch
+roslaunch lidar2d park_goal.launch
 ```
 * A trajektória tervezéshez:
 ```
