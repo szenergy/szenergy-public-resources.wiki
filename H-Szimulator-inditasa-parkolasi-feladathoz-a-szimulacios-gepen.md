@@ -1,6 +1,9 @@
 Ebben a wikiben leírom azokat a parancsokat amelyek szükségesek a szimulátor elindításához!
 
 # Lgsvl Simulátor
+
+![img](img/lgsvl_nissan03.gif)
+
 * A szimulátorban a használt Lidarok udp plugin alapján működnek, a szimulátorhoz használt jármű Json fájljában a lidar HostName  egyezen meg a wsl rendszer ip címével! 
 
  A Json-nak így kell kinéznie: https://github.com/szenergy/nissanleaf-lgsvl/blob/main/NissanLeafSensorShell.json
