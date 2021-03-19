@@ -13,6 +13,7 @@ Hungarian
 - [NDT comparison](https://github.com/szenergy/szenergy-public-resources/wiki/H-NDT-különböző-módszerek-összehasonlítása)
 - [CUDA install](https://github.com/szenergy/szenergy-public-resources/wiki/H-CUDA-telepítés)
 - [Szimulátor indítása parkolási feladathoz](https://github.com/szenergy/szenergy-public-resources/wiki/H-Szimulator-inditasa-parkolasi-feladathoz-a-szimulacios-gepen)
+- [WSL-el kapcsolatos hasznos infók](https://github.com/szenergy/szenergy-public-resources/wiki/H-WSL)
 
 [Sensor sets](https://github.com/szenergy/szenergy-public-resources/wiki/H-sensorset): 
 - [`2020.A`](https://github.com/szenergy/szenergy-public-resources/wiki/H-sensorset2020.A) (current)
