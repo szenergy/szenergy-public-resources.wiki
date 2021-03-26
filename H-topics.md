@@ -1,0 +1,22 @@
+# Legfontosabb topic-ok
+
+| Topic | Típus | Hz | Szenzor |
+| --- | --- | --- | --- |
+/gps/duro/current_pose | `geometry_msgs/PoseStamped` | 20 | Duro GPS (UTM)
+/gps/duro/imu | `sensor_msgs/Imu` | 200 | Duro GPS
+/gps/duro/mag | `sensor_msgs/MagneticField` | 25 | Duro GPS
+/gps/nova/current_pose | `geometry_msgs/PoseStamped` | 40 | Novatel GPS (UTM)
+/gps/nova/imu | `sensor_msgs/Imu` | 200 | Novatel GPS
+/left_os1/os1_cloud_node/imu | `sensor_msgs/Imu` | 100 | Ouster LIDAR
+/left_os1/os1_cloud_node/points | `sensor_msgs/PointCloud2` | 20 | Ouster LIDAR
+/right_os1/os1_cloud_node/imu | `sensor_msgs/Imu` | 100 | Ouster LIDAR
+/right_os1/os1_cloud_node/points | `sensor_msgs/PointCloud2` | 20 | Ouster LIDAR
+/velodyne_left/velodyne_points | `sensor_msgs/PointCloud2` | 20 | Velodyne LIDAR
+/velodyne_right/velodyne_points | `sensor_msgs/PointCloud2` | 20 | Velodyne LIDAR
+/cloud | `sensor_msgs/PointCloud2` | 25 | SICK LIDAR
+/scan | `sensor_msgs/LaserScan` | 25 | SICK LIDAR
+/zed_node/left/camera_info | `sensor_msgs/CameraInfo` | 30 | ZED kamera
+/zed_node/left/image_rect_color/compressed | `sensor_msgs/Image` | 20 | ZED kamera
+/vehicle_status | `autoware_msgs/VehicleStatus` | 100 | CAN adatok
+/current_pose | `geometry_msgs/PoseStamped` | 20 | Aktuális GPS
+/tf | `tf2_msgs/TFMessage` | 500+ | Transform
