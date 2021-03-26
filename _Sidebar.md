@@ -6,6 +6,7 @@ English
 
 Hungarian
 - [Wiki home](https://github.com/szenergy/szenergy-public-resources/wiki)
+- [Topics](https://github.com/szenergy/szenergy-public-resources/wiki/H-topics) 
 - [Transforms, frames](https://github.com/szenergy/szenergy-public-resources/wiki/H-TF) 
 - [Boot, systemd](https://github.com/szenergy/szenergy-public-resources/wiki/H-Boot-auto-start-systemd-vel)
 - [Diagnostics](https://github.com/szenergy/szenergy-public-resources/wiki/H-Diagnosztika)
