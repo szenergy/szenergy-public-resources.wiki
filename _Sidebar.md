@@ -17,6 +17,7 @@ Hungarian
 - [WSL-el kapcsolatos hasznos infók](https://github.com/szenergy/szenergy-public-resources/wiki/H-WSL)
 
 [Sensor sets](https://github.com/szenergy/szenergy-public-resources/wiki/H-sensorset): 
+- [`2021.L`](https://github.com/szenergy/szenergy-public-resources/wiki/H-sensorset2021.L) (current)
 - [`2020.A`](https://github.com/szenergy/szenergy-public-resources/wiki/H-sensorset2020.A) (current)
 - [`2020.S`](https://github.com/szenergy/szenergy-public-resources/wiki/H-sensorset2020.S) (current)
 - [`2019.A`](https://github.com/szenergy/szenergy-public-resources/wiki/H-sensorset2019.A) 
