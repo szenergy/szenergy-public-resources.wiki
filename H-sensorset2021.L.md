@@ -9,3 +9,6 @@ Szenzorok:
 |Camera|Allied Vision Mako G-319C 12mm focal length lens (32.8° FOV)|1|
 |Camera|Allied Vision Mako G-319C 16mm focal length lens (25.3° FOV)|1|
 |GPS|NovAtel PwrPak7D-E2|1|
+
+
+![img](img/2021.L.01.svg)
