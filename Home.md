@@ -8,7 +8,8 @@ The wiki is bilingual, if a wiki page is especially english :uk: `[ENG]` or  hun
 - [Diagnostics](https://github.com/szenergy/szenergy-public-resources/wiki/H-Diagnosztika) `[HUN]`
 
 - Sensor sets: 
-  - [`2020.A`](https://github.com/szenergy/szenergy-public-resources/wiki/H-sensorset2020.A) (current, Leaf)
+  - [`2020.A`](https://github.com/szenergy/szenergy-public-resources/wiki/H-sensorset2021.L) (current, Lexus rx450h)
+  - [`2020.A`](https://github.com/szenergy/szenergy-public-resources/wiki/H-sensorset2020.A) (current, Nissan Leaf)
   - [`2020.S`](https://github.com/szenergy/szenergy-public-resources/wiki/H-sensorset2020.S) (current, Szenergy)
   - [`2019.A`](https://github.com/szenergy/szenergy-public-resources/wiki/H-sensorset2019.A) 
   - [`2019.B`](https://github.com/szenergy/szenergy-public-resources/wiki/H-sensorset2019.B)
