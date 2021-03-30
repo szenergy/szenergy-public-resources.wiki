@@ -29,3 +29,5 @@ Vagy ugyanez parancsként (50 ms = 20 Hz):
 ``` c
 rosrun tf static_transform_publisher 1.769 0.58 1.278 3.1415926535 0.0 0.0 /base_link left_os1/os1_sensor 50  
 ``` 
+
+Példa a statikus trnaszform launch fájlra: [tf_nissanleaf_statictf.launch](https://github.com/szenergy/nissan_leaf_ros/blob/master/nissan_bringup/launch/tf_setup/tf_nissanleaf_statictf.launch)
