@@ -1,5 +1,6 @@
 # Most important autoware messages
 
+*Warning*: Autoware sometimes [changes](https://gitlab.com/autowarefoundation/autoware.ai/messages/-/merge_requests/16/diffs?commit_id=234ad070a92063b64ea8df792b46b59fefd5fe1f) the messages.
 
 ## `rosmsg show autoware_msgs/ControlCommandStamped`
 ``` r
