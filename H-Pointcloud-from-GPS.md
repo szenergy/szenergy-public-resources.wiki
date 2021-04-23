@@ -40,7 +40,7 @@ self.sub = rospy.Subscriber("left_os1/os1_cloud_node/points", PointCloud2, self.
 
 Ahhoz, hogy *.pcd* formátumban mentsük el az aktuális pontfelhőt futtasuk a következő parancsot,ez az aktuális mappába fogja menteni a *.pcd* fájlokat:
 ```
-pcl_ros pointcloud_to_pcd input:=/point_cloud_transformed
+rosrun pcl_ros pointcloud_to_pcd input:=/point_cloud_transformed
 ```
 A mentett fájlokat ezzel a parancsal tudjuk egy *.pcd* fájlba összesíteni
 ```
