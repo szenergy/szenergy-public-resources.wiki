@@ -17,6 +17,7 @@ Hungarian
 - [Szimulátor indítása parkolási feladathoz](https://github.com/szenergy/szenergy-public-resources/wiki/H-Szimulator-inditasa-parkolasi-feladathoz-a-szimulacios-gepen)
 - [WSL-el kapcsolatos hasznos infók](https://github.com/szenergy/szenergy-public-resources/wiki/H-WSL)
 - [GPS-based pointcloud map](https://github.com/szenergy/szenergy-public-resources/wiki/H-Pointcloud-from-GPS)
+- [Rviz video](https://github.com/szenergy/szenergy-public-resources/wiki/H-Rviz-video)
 
 [Sensor sets](https://github.com/szenergy/szenergy-public-resources/wiki/H-sensorset): 
 - [`2021.L`](https://github.com/szenergy/szenergy-public-resources/wiki/H-sensorset2021.L) (current)
