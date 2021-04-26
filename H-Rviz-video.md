@@ -6,7 +6,7 @@ Cél, hogy *egységes* vizuális megjelenése legyen videóinkank, így követke
 
 ## A módszer: közös launch file
 
-A [nissan_leaf_ros](https://github.com/szenergy/nissan_leaf_ros) repo tartalmazza a jármű 3D modellt és az RVIZ beállításokat is. 
+A [nissan_leaf_ros](https://github.com/szenergy/nissan_leaf_ros) repo tartalmazza a jármű [3D modellt](https://github.com/szenergy/nissan_leaf_ros/tree/master/nissan_bringup/meshes) és az [RVIZ beállításokat](https://github.com/szenergy/nissan_leaf_ros/tree/master/nissan_bringup/param) is. 
 Röviden a lépések `catkin_ws` workspace esetén:
 ```
 cd ~/catkin_ws/src
