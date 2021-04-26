@@ -23,12 +23,12 @@ Nem kötelező a fenti rviz config használata, ugyanaez a kinézet elérhető, 
 - fehér háttér
 - fix LIDAR színezés tehát `Autocompute Intensity Bounds` hamis, Ousternél az Intensity 0-2000 (min-max), Velodyne esetén 0-200, invert rainbow
   - további infó: [wiki.ros.org/rviz/DisplayTypes/PointCloud](http://wiki.ros.org/rviz/DisplayTypes/PointCloud)
-- grid valamelyik global (map) frame-be
+- grid valamelyik global (map) frame-be, opcionálisan (kivétel lehet az utóval mozgó grid, ha kifejezetten az autótól való távolságot szeretnénk szemléttetni)
 
 
 ### Egyéb megjegyzések
 - Az Eucledian cluster detect távolásgot jelző markere alapból fehér, ezt célszerű átállítani
-- A lanelet markerek fehérek, de ezt is könnyen át lhet állítani 
+- A lanelet markerek fehérek, de ezt is könnyen át lehet állítani 
 
 A következőképp kellene nagyjából kinéznie:
 
