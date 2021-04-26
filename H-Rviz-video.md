@@ -18,7 +18,7 @@ roslaunch nissan_bringup 3d_nissan.launch
 ```
 Megjegyzés: feltételezzük, hogy a bashrc-ben van egy `source ~/catkin_ws/devel/setup.bash` sor. 
 
-Ezutáén így indítható:
+Ezután így indítható:
 ```
 roslaunch nissan_bringup rviz01.launch
 ```
