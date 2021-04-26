@@ -23,7 +23,7 @@ Nem kötelező a fenti rviz config használata, ugyanaez a kinézet elérhető, 
 - fehér háttér
 - fix LIDAR színezés tehát `Autocompute Intensity Bounds` hamis, Ousternél az Intensity 0-2000 (min-max), Velodyne esetén 0-200, invert rainbow
   - további infó: [wiki.ros.org/rviz/DisplayTypes/PointCloud](http://wiki.ros.org/rviz/DisplayTypes/PointCloud)
-- grid valamelyik global (map) frame-be, opcionálisan (kivétel lehet az utóval mozgó grid, ha kifejezetten az autótól való távolságot szeretnénk szemléttetni)
+- grid valamelyik global (map) frame-be, opcionálisan (kivétel lehet az autóval mozgó grid, ha kifejezetten az autótól való távolságot szeretnénk szemléttetni)
 
 
 ### Egyéb megjegyzések
