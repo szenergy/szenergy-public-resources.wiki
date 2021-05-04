@@ -35,6 +35,7 @@ Nem kötelező a fenti rviz config használata, ugyanaez a kinézet elérhető, 
 
 ### Egyéb megjegyzések
 - Az Eucledian cluster detect távolásgot jelző markere alapból fehér, ezt célszerű átállítani
+  - `/home/nvidia/autoware.ai/src/autoware/visualization/detected_objects_visualizer/src/visualize_detected_objects.cpp` >> 51. sora a 255 fehér helyett legyen 100 szürke pl: `private_nh_.param<std::vector<double>>("label_color", color, {100.,100.,100.,1.0});` majd `AUTOWARE_COMPILE_WITH_CUDA=1 colcon build --cmake-args -DCMAKE_BUILD_TYPE=Release --packages-select detected_objects_visualizer`
 - A lanelet markerek fehérek, de ezt is könnyen át lehet állítani 
 
 A következőképp kellene nagyjából kinéznie:
