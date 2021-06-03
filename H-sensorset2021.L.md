@@ -12,3 +12,7 @@ Szenzorok:
 
 
 ![img](img/2021.L.01.svg)
+![img](img/2021.L.lexus.front.svg)
+![img](img/2021.L.lexus.back.svg)
+![img](img/2021.L.lexus.left.svg)
+![img](img/2021.L.lexus.top.svg)
