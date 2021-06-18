@@ -32,7 +32,7 @@ roslaunch lidar2d park_goal.launch
 ```
 * A trajektória tervezéshez:
 ```
-rosrun jkk_project_framework_build_ver1_2 jkk_project_framework_build_ver1_2_node
+rosrun parking_trajectory_planner parking_trajectory_planner_node
 ```
 * MPC indításához:
 ```
