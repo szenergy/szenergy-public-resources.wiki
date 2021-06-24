@@ -272,3 +272,502 @@ visualization_msgs/Marker[] markers
   bool mesh_use_embedded_materials
 ```
 ## Példa a topicok tartalmára
+
+### `rostopic echo -n1 /detection/lidar_detector/objects`
+``` r
+header: 
+  seq: 61946
+  stamp: 
+    secs: 1622537697
+    nsecs: 501269730
+  frame_id: "right_os1/os1_lidar"
+objects: 
+  - 
+    header: 
+      seq: 62448
+      stamp: 
+        secs: 1622537697
+        nsecs: 501269730
+      frame_id: "right_os1/os1_lidar"
+    id: 0
+    label: "unknown"
+    score: 1.0
+    color: 
+      r: 0.0
+      g: 0.0
+      b: 0.0
+      a: 0.0
+    valid: True
+    space_frame: "right_os1/os1_lidar"
+    pose: 
+      position: 
+        x: 16.2884979248
+        y: 4.96796655655
+        z: -0.807406663895
+      orientation: 
+        x: 0.0
+        y: 0.0
+        z: 0.0
+        w: 1.0
+    dimensions: 
+      x: 1.27664756775
+      y: 0.933905601501
+      z: 0.715550899506
+    variance: 
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    velocity: 
+      linear: 
+        x: 0.0
+        y: 0.0
+        z: 0.0
+      angular: 
+        x: 0.0
+        y: 0.0
+        z: 0.0
+    acceleration: 
+      linear: 
+        x: 0.0
+        y: 0.0
+        z: 0.0
+      angular: 
+        x: 0.0
+        y: 0.0
+        z: 0.0
+    pointcloud: 
+      header: 
+        seq: 62448
+        stamp: 
+          secs: 1622537697
+          nsecs: 501269730
+        frame_id: "right_os1/os1_lidar"
+      height: 1
+      width: 14
+      fields: 
+        - 
+          name: "x"
+          offset: 0
+          datatype: 7
+          count: 1
+        - 
+          name: "y"
+          offset: 4
+          datatype: 7
+          count: 1
+        - 
+          name: "z"
+          offset: 8
+          datatype: 7
+          count: 1
+        - 
+          name: "rgb"
+          offset: 16
+          datatype: 7
+          count: 1
+      is_bigendian: False
+      point_step: 32
+      row_step: 448
+      data: [136, 116, 129, 65, 35, 187, 166, 64, 22, 129, ... <- hosszú -> ...  103, 122, 65, 221, 39, 162, 64, 176, 36, 149, 191, 0, 0, 128, 63, 187, 81, 151, 255, 127, 0, 0, 0, 0, 144, 231, 3, 2, 0, 0, 0]
+      is_dense: True
+    convex_hull: 
+      header: 
+        seq: 62448
+        stamp: 
+          secs: 1622537697
+          nsecs: 501269730
+        frame_id: "right_os1/os1_sensor"
+      polygon: 
+        points: 
+          - 
+            x: 16.9268226624
+            y: 4.54669570923
+            z: -1.16518211365
+          - 
+            x: 16.2047786713
+            y: 5.4349193573
+            z: -1.16518211365
+          - 
+            x: 15.6501750946
+            y: 5.0673661232
+            z: -1.16518211365
+          - 
+            x: 16.6249084473
+            y: 4.5010137558
+            z: -1.16518211365
+          - 
+            x: 16.6930541992
+            y: 4.51073884964
+            z: -1.16518211365
+          - 
+            x: 16.9268226624
+            y: 4.54669570923
+            z: -1.16518211365
+    candidate_trajectories: 
+      id: 0
+      lanes: []
+    pose_reliable: False
+    velocity_reliable: False
+    acceleration_reliable: False
+    image_frame: ''
+    x: 0
+    y: 0
+    width: 0
+    height: 0
+    angle: 0.0
+    roi_image: 
+      header: 
+        seq: 0
+        stamp: 
+          secs: 0
+          nsecs:         0
+        frame_id: ''
+      height: 0
+      width: 0
+      encoding: ''
+      is_bigendian: 0
+      step: 0
+      data: []
+    indicator_state: 0
+    behavior_state: 0
+    user_defined_info: []
+  - 
+    header: 
+      seq: 62448
+      stamp: 
+        secs: 1622537697
+        nsecs: 501269730
+      frame_id: "right_os1/os1_lidar"
+    id: 0
+    label: "unknown"
+    score: 1.0
+    color: 
+      r: 0.0
+      g: 0.0
+      b: 0.0
+      a: 0.0
+    valid: True
+    space_frame: "right_os1/os1_lidar"
+    pose: 
+      position: 
+        x: -2.10847187042
+        y: -4.32671737671
+        z: -0.820603609085
+      orientation: 
+        x: 0.0
+        y: 0.0
+        z: 0.0
+        w: 1.0
+    dimensions: 
+      x: 2.53639912605
+      y: 5.82645893097
+      z: 0.958348274231
+    variance: 
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    velocity: 
+      linear: 
+        x: 0.0
+        y: 0.0
+        z: 0.0
+      angular: 
+        x: 0.0
+        y: 0.0
+        z: 0.0
+    acceleration: 
+      linear: 
+        x: 0.0
+        y: 0.0
+        z: 0.0
+      angular: 
+        x: 0.0
+        y: 0.0
+        z: 0.0
+    pointcloud: 
+      header: 
+        seq: 62448
+        stamp: 
+          secs: 1622537697
+          nsecs: 501269730
+        frame_id: "right_os1/os1_lidar"
+      height: 1
+      width: 828
+      fields: 
+        - 
+          name: "x"
+          offset: 0
+          datatype: 7
+          count: 1
+        - 
+          name: "y"
+          offset: 4
+          datatype: 7
+          count: 1
+        - 
+          name: "z"
+          offset: 8
+          datatype: 7
+          count: 1
+        - 
+          name: "rgb"
+          offset: 16
+          datatype: 7
+          count: 1
+      is_bigendian: False
+      point_step: 32
+      row_step: 26496
+      data: [21, 28, 87, 191, 44, 29, 228, ... <- hosszú -> ...  127, 0, 0, 0, 0, 144, 231, 3, 2, 0, 0, 0]
+      is_dense: True
+    convex_hull: 
+      header: 
+        seq: 62448
+        stamp: 
+          secs: 1622537697
+          nsecs: 501269730
+        frame_id: "right_os1/os1_sensor"
+      polygon: 
+        points: 
+          - 
+            x: -0.840272247791
+            y: -7.1285610199
+            z: -1.2997777462
+          - 
+            x: -1.59819984436
+            y: -1.91646587849
+            z: -1.2997777462
+          - 
+            x: -1.61629629135
+            y: -1.79461312294
+            z: -1.2997777462
+          - 
+            x: -1.71442615986
+            y: -1.64792513847
+            z: -1.2997777462
+          - 
+            x: -1.75191152096
+            y: -1.60022485256
+            z: -1.2997777462
+          - 
+            x: -1.79646360874
+            y: -1.56179749966
+            z: -1.2997777462
+          - 
+            x: -1.82283127308
+            y: -1.54585587978
+            z: -1.2997777462
+          - 
+            x: -2.65472269058
+            y: -1.43099975586
+            z: -1.2997777462
+          - 
+            x: -2.78368902206
+            y: -1.41348803043
+            z: -1.2997777462
+          - 
+            x: -2.82761144638
+            y: -1.43276274204
+            z: -1.2997777462
+          - 
+            x: -2.99814248085
+            y: -1.52582645416
+            z: -1.2997777462
+          - 
+            x: -3.17892980576
+            y: -2.44736456871
+            z: -1.2997777462
+          - 
+            x: -3.37667131424
+            y: -7.23994684219
+            z: -1.2997777462
+          - 
+            x: -1.3063492775
+            y: -7.23261976242
+            z: -1.2997777462
+          - 
+            x: -0.939049243927
+            y: -7.22048187256
+            z: -1.2997777462
+          - 
+            x: -0.840272247791
+            y: -7.1285610199
+            z: -1.2997777462
+    candidate_trajectories: 
+      id: 0
+      lanes: []
+    pose_reliable: False
+    velocity_reliable: False
+    acceleration_reliable: False
+    image_frame: ''
+    x: 0
+    y: 0
+    width: 0
+    height: 0
+    angle: 0.0
+    roi_image: 
+      header: 
+        seq: 0
+        stamp: 
+          secs: 0
+          nsecs:         0
+        frame_id: ''
+      height: 0
+      width: 0
+      encoding: ''
+      is_bigendian: 0
+      step: 0
+      data: []
+    indicator_state: 0
+    behavior_state: 0
+    user_defined_info: []
+---
+
+
+```
+
+### `rostopic echo -n1 /detection/lidar_detector/objects_markers`
+``` r
+markers: 
+  - 
+    header: 
+      seq: 61946
+      stamp: 
+        secs: 1622537697
+        nsecs: 501269730
+      frame_id: "right_os1/os1_lidar"
+    ns: "/detection/lidar_detector/label_markers"
+    id: 0
+    type: 9 ### távolásg TEXT_VIEW_FACING
+    action: 0
+    pose: 
+      position: 
+        x: 16.2884979248
+        y: 4.96796655655
+        z: 1.0
+      orientation: 
+        x: 0.0
+        y: 0.0
+        z: 0.0
+        w: 0.0
+    scale: 
+      x: 1.5
+      y: 1.5
+      z: 1.0
+    color: 
+      r: 0.392156869173
+      g: 0.392156869173
+      b: 0.392156869173
+      a: 1.0
+    lifetime: 
+      secs: 0
+      nsecs: 200000000
+    frame_locked: False
+    points: []
+    colors: []
+    text: "17.0 m"
+    mesh_resource: ''
+    mesh_use_embedded_materials: False
+  - 
+    header: 
+      seq: 61946
+      stamp: 
+        secs: 1622537697
+        nsecs: 501269730
+      frame_id: "right_os1/os1_lidar"
+    ns: "/detection/lidar_detector/hull_markers"
+    id: 21
+    type: 4 ### poligon LINE_STRIP
+    action: 0
+    pose: 
+      position: 
+        x: 0.0
+        y: 0.0
+        z: 0.0
+      orientation: 
+        x: 0.0
+        y: 0.0
+        z: 0.0
+        w: 0.0
+    scale: 
+      x: 0.2
+      y: 0.0
+      z: 0.0
+    color: 
+      r: 0.20000000298
+      g: 0.800000011921
+      b: 0.20000000298
+      a: 0.800000011921
+    lifetime: 
+      secs: 0
+      nsecs: 200000000
+    frame_locked: False
+    points: 
+      - 
+        x: 16.9268226624
+        y: 4.54669570923
+        z: -1.16518211365
+      - 
+        x: 16.2047786713
+        y: 5.4349193573
+        z: -1.16518211365
+      - 
+        x: 15.6501750946
+        y: 5.0673661232
+        z: -1.16518211365
+      - 
+        x: 16.6249084473
+        y: 4.5010137558
+        z: -1.16518211365
+      - 
+        x: 16.6930541992
+        y: 4.51073884964
+        z: -1.16518211365
+      - 
+        x: 16.9268226624
+        y: 4.54669570923
+        z: -1.16518211365
+    colors: []
+    text: ''
+    mesh_resource: ''
+    mesh_use_embedded_materials: False
+  - 
+    header: 
+      seq: 61946
+      stamp: 
+        secs: 1622537697
+        nsecs: 501269730
+      frame_id: "right_os1/os1_lidar"
+    ns: "/detection/lidar_detector/centroid_markers"
+    id: 62
+    type: 2 # középpont SPHERE
+    action: 0
+    pose: 
+      position: 
+        x: 7.13503932953
+        y: 6.89101028442
+        z: -1.22008383274
+      orientation: 
+        x: 0.0
+        y: 0.0
+        z: 0.0
+        w: 1.0
+    scale: 
+      x: 0.5
+      y: 0.5
+      z: 0.5
+    color: 
+      r: 0.301960796118
+      g: 0.474509805441
+      b: 1.0
+      a: 0.800000011921
+    lifetime: 
+      secs: 0
+      nsecs: 200000000
+    frame_locked: False
+    points: []
+    colors: []
+    text: ''
+    mesh_resource: ''
+    mesh_use_embedded_materials: False
+---
+```
