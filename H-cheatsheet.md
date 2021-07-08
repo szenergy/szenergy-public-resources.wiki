@@ -9,10 +9,35 @@ rsync -avzh --progress nvidia@192.168.1.5:/mnt/storage_1tb/2021-07-02/ /mnt/c/ba
 ```
 
 ## `rosbag record`
+
 [Wiki](http://wiki.ros.org/rosbag/Commandline#rosbag_record)
+
 Pl packet végű, clouddal kezdődő topicokon kívül minden mentése, nagy buffer size mellett:
+
 ``` r
 rosbag record -a -O szurt_adatok.bag -x "(.*)_packets|cloud(.*)" -b 4096
 ```
 
 ## `rosbag play`
+
+[Wiki](http://wiki.ros.org/rosbag/Commandline#rosbag_play)
+
+Loopolva, rendszeridős szerint hirdetett timestampekkel:
+
+``` r
+rosparam set use_sim_time true
+rosbag play valami.bag --clock -l
+```
+
+
+## `relay`
+
+[Wiki](http://wiki.ros.org/topic_tools/relay)
+
+Topic lemásolása egy másik topiccá:
+
+``` r
+rosrun topic_tools relay /cloud_pcd /left_os1/os1_cloud_node/points
+```
+
+
