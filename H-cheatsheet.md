@@ -40,4 +40,8 @@ Topic lemásolása egy másik topiccá:
 rosrun topic_tools relay /cloud_pcd /left_os1/os1_cloud_node/points
 ```
 
+## `ntp`
 
+``` r
+sudo apt install ntp
+```
