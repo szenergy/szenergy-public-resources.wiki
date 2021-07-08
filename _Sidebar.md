@@ -6,9 +6,9 @@ English
 - [Autoware msgs](https://github.com/szenergy/szenergy-public-resources/wiki/E-Autoware-msgs)
 
 Hungarian
-- [Wiki home](https://github.com/szenergy/szenergy-public-resources/wiki)
 - [Topics](https://github.com/szenergy/szenergy-public-resources/wiki/H-topics) 
-- [Transforms, frames](https://github.com/szenergy/szenergy-public-resources/wiki/H-TF) 
+- [Transforms, frames](https://github.com/szenergy/szenergy-public-resources/wiki/H-TF)
+- [Cheatsheet](https://github.com/szenergy/szenergy-public-resources/wiki/H-cheatsheet)
 - [Boot, systemd](https://github.com/szenergy/szenergy-public-resources/wiki/H-Boot-auto-start-systemd-vel)
 - [Diagnostics](https://github.com/szenergy/szenergy-public-resources/wiki/H-Diagnosztika)
 - [NDT basics](https://github.com/szenergy/szenergy-public-resources/wiki/H-NDT-Kisokos)
