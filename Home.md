@@ -28,3 +28,5 @@ The wiki is bilingual, if a wiki page is especially english :uk: `[ENG]` or  hun
 
 
 
+![img1](https://raw.githubusercontent.com/szenergy/szenergy-public-resources/master/img/dataset-animation01.gif)
+
