@@ -31,7 +31,7 @@
 /gps/duro/imu | `sensor_msgs/Imu` | 200 | Duro GPS | A madgwick filter használja az orientáció előállításához
 /gps/duro/mag | `sensor_msgs/MagneticField` | 25 | Duro GPS | A madgwick filter használja az orientáció előállításához
 /os_cloud_node/imu | `sensor_msgs/Imu` | 100 | Ouster LIDAR
-/os_cloud_node/points | `sensor_msgs/PointCloud2` | 20 | Ouster LIDAR
+/os_cloud_node/points| `sensor_msgs/PointCloud2` | 20 | Ouster LIDAR
 /cloud | `sensor_msgs/PointCloud2` | 50 | SICK LIDAR
 /scan | `sensor_msgs/LaserScan` | 50 | SICK LIDAR
 /tf | `tf2_msgs/TFMessage` | 500+ | Transform
