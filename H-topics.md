@@ -1,5 +1,7 @@
 # Legfontosabb topic-ok
 
+##  Nissan Leaf
+
 | Topic | Típus | Hz | Szenzor |
 | --- | --- | --- | --- |
 /gps/duro/current_pose | `geometry_msgs/PoseStamped` | 20 | Duro GPS (UTM)
@@ -19,4 +21,17 @@
 /zed_node/left/image_rect_color/compressed | `sensor_msgs/Image` | 20 | ZED kamera
 /vehicle_status | `autoware_msgs/VehicleStatus` | 100 | CAN adatok
 /current_pose | `geometry_msgs/PoseStamped` | 20 | Aktuális GPS
+/tf | `tf2_msgs/TFMessage` | 500+ | Transform
+
+## Szemission
+| Topic | Típus | Hz | Szenzor | Megjegyzés |
+| --- | --- | --- | --- | --- |
+/gps/current_pose | `geometry_msgs/PoseStamped` | 10 | Duro GPS (UTM) | A GPS pozíciójához tartozó pózt és orientációt is tartalmaz
+/gps/duro/current_pose | `geometry_msgs/PoseStamped` | 10 | Duro GPS (UTM) | Nem tartalmaz orientációt
+/gps/duro/imu | `sensor_msgs/Imu` | 200 | Duro GPS | A madgwick filter használja az orientáció előállításához
+/gps/duro/mag | `sensor_msgs/MagneticField` | 25 | Duro GPS | A madgwick filter használja az orientáció előállításához
+/os_cloud_node/imu | `sensor_msgs/Imu` | 100 | Ouster LIDAR
+/os_cloud_node/points | `sensor_msgs/PointCloud2` | 20 | Ouster LIDAR
+/cloud | `sensor_msgs/PointCloud2` | 50 | SICK LIDAR
+/scan | `sensor_msgs/LaserScan` | 50 | SICK LIDAR
 /tf | `tf2_msgs/TFMessage` | 500+ | Transform
