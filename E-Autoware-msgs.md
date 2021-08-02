@@ -2,6 +2,14 @@
 
 *Warning*: Autoware sometimes [changes](https://gitlab.com/autowarefoundation/autoware.ai/messages/-/merge_requests/16/diffs?commit_id=234ad070a92063b64ea8df792b46b59fefd5fe1f) the messages.
 
+## Clone and build (only the messages not entire autoware)
+
+```
+cd ~/catkin_ws
+git clone https://github.com/Autoware-AI/messages
+catkin build 
+```
+
 ## `rosmsg show autoware_msgs/ControlCommandStamped`
 ``` r
 std_msgs/Header header
