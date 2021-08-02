@@ -4,10 +4,10 @@
 
 | Topic | Típus | Hz | Szenzor |
 | --- | --- | --- | --- |
-/gps/duro/current_pose | `geometry_msgs/PoseStamped` | 20 | Duro GPS (UTM)
+/gps/duro/current_pose | `geometry_msgs/PoseStamped` | 10 | Duro GPS (UTM)
 /gps/duro/imu | `sensor_msgs/Imu` | 200 | Duro GPS
 /gps/duro/mag | `sensor_msgs/MagneticField` | 25 | Duro GPS
-/gps/nova/current_pose | `geometry_msgs/PoseStamped` | 40 | Novatel GPS (UTM)
+/gps/nova/current_pose | `geometry_msgs/PoseStamped` | 20 | Novatel GPS (UTM)
 /gps/nova/imu | `sensor_msgs/Imu` | 200 | Novatel GPS
 /left_os1/os1_cloud_node/imu | `sensor_msgs/Imu` | 100 | Ouster LIDAR
 /left_os1/os1_cloud_node/points | `sensor_msgs/PointCloud2` | 20 | Ouster LIDAR
