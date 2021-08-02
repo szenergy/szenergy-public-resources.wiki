@@ -10,6 +10,10 @@ git clone https://github.com/Autoware-AI/messages
 catkin build 
 ```
 
+```
+catkin build autoware_msgs
+```
+
 ## `rosmsg show autoware_msgs/ControlCommandStamped`
 ``` r
 std_msgs/Header header
