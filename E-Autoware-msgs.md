@@ -9,7 +9,7 @@ cd ~/catkin_ws
 git clone https://github.com/Autoware-AI/messages
 catkin build 
 ```
-
+or
 ```
 catkin build autoware_msgs
 ```
