@@ -36,5 +36,6 @@ rosrun parking_trajectory_planner parking_trajectory_planner_node
 ```
 * MPC indításához:
 ```
+source ~/autoware.ai/install/setup.bash
 roslaunch lgsvl_nissanleaf_ros parking_challange.launch
 ```
