@@ -45,3 +45,7 @@ rosrun topic_tools relay /cloud_pcd /left_os1/os1_cloud_node/points
 ``` r
 sudo apt install ntp
 ```
+``` r
+sudo apt-get install ntpdate
+sudo ntpdate ntp.ubuntu.com
+```
