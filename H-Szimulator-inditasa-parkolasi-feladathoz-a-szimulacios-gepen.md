@@ -39,8 +39,13 @@ roslaunch lidar2d park_goal.launch
 ```
 rosrun parking_trajectory_planner parking_trajectory_planner_node
 ```
-* MPC indításához:
+* MPC indításához GPS-es verzió:
 ```
 source ~/autoware.ai/install/setup.bash
 roslaunch lgsvl_nissanleaf_ros parking_challange.launch
+```
+* MPC indításához odometriás verzió:
+```
+source ~/autoware.ai/install/setup.bash
+roslaunch lgsvl_nissanleaf_ros parking_challange_odom.launch
 ```
