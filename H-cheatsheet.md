@@ -49,3 +49,9 @@ sudo apt install ntp
 sudo apt-get install ntpdate
 sudo ntpdate ntp.ubuntu.com
 ```
+
+## `nmap`
+``` r
+nmap 192.168.1.0-255
+```
+
