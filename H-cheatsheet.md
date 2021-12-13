@@ -65,3 +65,7 @@ screen -m -d -S campfly bash -c 'roslaunch drone_bringup campus_fly.launch'
 - restore screen:  `screen -r roscore` / `screen -r campfly`
 - detach: `Ctrl-a` + `Ctrl-d`
 - kill: `killall -9 screen` and `screen -wipe`
+
+
+## `nmtui`
+
