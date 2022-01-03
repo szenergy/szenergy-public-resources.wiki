@@ -33,3 +33,5 @@ Submodules must be added to the root folder of the master repo.
 
 The submodule pointers must point to specific tags. Before a functional test occurs, it must be validated in simulation environment. At this stage, at least one submodule must be in test status. When the simulation validation occurred for the functional level, the master repo must be given a functest_vX.Y tag and used during vehicle testing. Once the functional changes are done on component level, and the functionality is validated on vehicle level, the component commits must be given release_vX.Y tag, this tag must be pulled in the master repo, and the master repo must be given a funcrelease_vX.Y. From this point on this latest tag is considered to be the most complete, stable version of the entire function.
 
+
+
