@@ -11,7 +11,7 @@ different ROS nodes exist, mostly in separate repositories. Each repository cont
 The developed functionalities / ROS node means a software component, which cannot be used on its own. Therefore it is necessary to know which function we shall use the given component (component = e.g. sensing, function = e.g. parking mission).
 
 ## Branching strategy
-Component repositories must at least contain a release branch, a development branch and occasionally one or more feature branches. The branching concept on component level is introduced through an example. The instance repository is the parking_trajectory_planner repo.
+Component repositories must at least contain a release branch, a development branch and occasionally one or more feature branches.
 1. The parking trajectory planner repository contains a stable, working version of the software on the development branch.
 2. A bug fix / new feature development task must be done. For this, a side branch is created either under feature/xxx or bugfix/xxx with a meaningful name. 
 3. The development happens on this side branch and continuously validated through simulation / unit tests.
