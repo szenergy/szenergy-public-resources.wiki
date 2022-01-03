@@ -28,6 +28,8 @@ We must develop a given component in its own repository. E.g. lane edge detectio
 If we want to develop / integrate a functionality (e.g. parking mission) we must establish a master repository (parking_master_repo) with the naming convention of xxx_master_repo. This repository is not a developer repository, therefore it shall not directly contain code under development. It can only contain documentation (or other description file) which is valid for the entire functionality. The master_repo must include submodules /subrepos of ALL component repositories which is needed for the given functionality. A master_repo is good, if somebody wants to use this functionality, he/she can only pull the master repo, and a stable, valid version of the software will be present on his/her computer.
 There must be one nominated responsible for the given master_repo who ensures valid subrepo structure all the time.
 The master repo must contain one branch only!
-Submodules must be added to the root folder of the master repo. 
+Submodules must be added to the root folder of the master repo.
+***
+
 The submodule pointers must point to specific tags. Before a functional test occurs, it must be validated in simulation environment. At this stage, at least one submodule must be in test status. When the simulation validation occurred for the functional level, the master repo must be given a functest_vX.Y tag and used during vehicle testing. Once the functional changes are done on component level, and the functionality is validated on vehicle level, the component commits must be given release_vX.Y tag, this tag must be pulled in the master repo, and the master repo must be given a funcrelease_vX.Y. From this point on this latest tag is considered to be the most complete, stable version of the entire function.
 
