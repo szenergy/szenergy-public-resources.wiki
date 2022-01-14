@@ -20,3 +20,19 @@ roslaunch velodyne_pointcloud VLP16_points.launch
 ```
 roslaunch velodyne_pointcloud VLP-32C_points.launch
 ```
+* A pálya szél meghatározásához
+```
+roslaunch slalom slalom.launch
+```
+* a slalom elindításához
+```
+rosrun slalom circles.py
+```
+
+A Szimuláció neve: Shell AUC Distance
+A jármű neve: NissanLeaf with sick and 1 ouster
+
+# kimenetek:
+* valid circles
+* goal_midle
+
