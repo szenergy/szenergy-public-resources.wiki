@@ -10,7 +10,7 @@ roslaunch lgsvl_nissanleaf_ros tf_model_bridge.launch
 ```
 roslaunch lgsvl_nissanleaf_ros tf_odom_model_bridge_leaf.launch
 ```
-**vagy**
+**vagy szemissionel**
 ```
 roslaunch lgsvl_nissanleaf_ros tf_odom_model_bridge_szemission.launch
 ```
