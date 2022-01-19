@@ -6,9 +6,13 @@ Terminálban a következő parancsokat kell kiadni:
 ```
 roslaunch lgsvl_nissanleaf_ros tf_model_bridge.launch
 ```
-**Ugyanez odometriával gps nélkül:**
+**Ugyanez odometriával gps nélkül Leafel:**
 ```
-roslaunch lgsvl_nissanleaf_ros tf_odom_model_bridge.launch
+roslaunch lgsvl_nissanleaf_ros tf_odom_model_bridge_leaf.launch
+```
+**vagy**
+```
+roslaunch lgsvl_nissanleaf_ros tf_odom_model_bridge_szemission.launch
 ```
 
 * /scan topic indításához:
