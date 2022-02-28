@@ -20,6 +20,7 @@
 /zed_node/left/camera_info | `sensor_msgs/CameraInfo` | 30 | ZED kamera
 /zed_node/left/image_rect_color/compressed | `sensor_msgs/Image` | 20 | ZED kamera
 /vehicle_status | `autoware_msgs/VehicleStatus` | 100 | CAN adatok
+/ctrl_cmd | `autoware_msgs/ControlCommandStamped` | 20 | Referencia sebesség és kormyánszög
 /current_pose | `geometry_msgs/PoseStamped` | 20 | Aktuális GPS
 /tf | `tf2_msgs/TFMessage` | 500+ | Transform
 
