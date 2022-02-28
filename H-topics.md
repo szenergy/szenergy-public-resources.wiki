@@ -36,3 +36,11 @@
 /cloud | `sensor_msgs/PointCloud2` | 50 | SICK LIDAR
 /scan | `sensor_msgs/LaserScan` | 50 | SICK LIDAR
 /tf | `tf2_msgs/TFMessage` | 500+ | Transform
+
+
+## Lexus rx450h
+| Topic | Típus | Hz | Szenzor | Megjegyzés |
+| --- | --- | --- | --- | --- |
+/pacmod/as_rx/accel_cmd | `pacmod_msgs/SystemCmdFloat` | 20 Hz+  | Gyorsulás (gázpedál) | Referencia
+/pacmod/parsed_tx/accel_rpt | `pacmod_msgs/SystemRptFloat` | 20 Hz+ | Gyorsulás (gázpedál) | Aktuális
+/pacmod/parsed_tx/vehicle_speed_rpt | `pacmod_msgs/VehicleSpeedRpt` | 20 Hz+ | Sebesség | Aktuális
