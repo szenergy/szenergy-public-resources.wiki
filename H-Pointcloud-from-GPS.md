@@ -1,10 +1,10 @@
 ![img](img/pcd_example01.png)
 
-
+Használjuk ezt a repot:
 https://github.com/lucasw/transform_point_cloud
 
 `transform_point_cloud_py.py` \
-A topic-ot nevezzük át arra amelyik szenzornak az adatait szeretnénk használni, érdemes lehet az Autoware [points_concat](https://github.com/Autoware-AI/core_perception/blob/master/points_preprocessor/launch/points_concat_filter.launch) node-ját használni hogy az autó körül több környezeti elem látszódjon.
+A topic-ot nevezzük át arra amelyik szenzornak az adatait szeretnénk használni, érdemes lehet az Autoware [points_concat](https://github.com/Autoware-AI/core_perception/blob/master/points_preprocessor/launch/points_concat_filter.launch) node-ját használni hogy az autó körül több környezeti elem látszódjon. (ez az autoware-es lépés kihagyható csak csak egyetlen LIDAR-ból dolgozunk)
 ``` python
 self.sub = rospy.Subscriber("left_os1/os1_cloud_node/points", PointCloud2, self.point_cloud_callback, queue_size=10)
 ```
