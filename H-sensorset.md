@@ -4,6 +4,9 @@
 [`2019.A`](https://github.com/szenergy/szenergy-public-resources/wiki/H-sensorset2019.A)\
 [`2019.B`](https://github.com/szenergy/szenergy-public-resources/wiki/H-sensorset2019.B)
 
+
+![img](img/rviz02.gif)
+
 ## `2020.S` preview
 ![img](img/2020.S.01.svg)
 ## `2020.A` preview
