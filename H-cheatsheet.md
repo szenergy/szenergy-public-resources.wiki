@@ -56,16 +56,19 @@ nmap 192.168.1.0-255
 ```
 
 ## `screen`
+start new named screen session: 
 ``` r
 screen -m -d -S roscore bash -c roscore
 screen -m -d -S campfly bash -c 'roslaunch drone_bringup campus_fly.launch'
+screen -m -d -S rviz1 bash -c 'rosrun rviz rviz'
 ```
 
 - list screen: `screen -ls`
-- restore screen:  `screen -r roscore` / `screen -r campfly`
+- restore screen:  `screen -r roscore` / `screen -r campfly` /  `screen -r rviz1`
 - detach: `Ctrl-a` + `Ctrl-d`
 - kill: `killall -9 screen` and `screen -wipe`
 
 
 ## `nmtui`
+![nmtui](https://user-images.githubusercontent.com/11504709/160778891-0c06e338-405f-43c6-8aac-928af33c057e.png)
 
