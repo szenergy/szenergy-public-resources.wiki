@@ -62,6 +62,8 @@ screen -m -d -S roscore bash -c roscore
 screen -m -d -S campfly bash -c 'roslaunch drone_bringup campus_fly.launch'
 screen -m -d -S rviz1 bash -c 'rosrun rviz rviz'
 ```
+További példák shell scriptként itt: https://github.com/szenergy/demo_shell_scipts
+
 
 - list screen: `screen -ls`
 - restore screen:  `screen -r roscore` / `screen -r campfly` /  `screen -r rviz1`
