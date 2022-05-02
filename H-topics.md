@@ -24,6 +24,8 @@
 /current_pose | `geometry_msgs/PoseStamped` | 20 | Aktuális GPS
 /tf | `tf2_msgs/TFMessage` | 500+ | Transform
 
+[Example](https://github.com/szenergy/szenergy-public-resources/blob/master/data/rosbag/details/leaf-2022-03-26-zala-smart-city.md)
+
 ## Szemission
 | Topic | Típus | Hz | Szenzor | Megjegyzés |
 | --- | --- | --- | --- | --- |
