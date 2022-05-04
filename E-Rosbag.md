@@ -51,6 +51,8 @@ Press play and play aroud the data.
 
 ![](img/dataset05.png)
 
+https://www.youtube.com/shorts/7p68zytG10Q
+
 # Plotjuggler
 - https://github.com/facontidavide/PlotJuggler
 - https://www.plotjuggler.io/
