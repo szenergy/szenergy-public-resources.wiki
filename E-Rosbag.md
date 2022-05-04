@@ -7,6 +7,7 @@ Here are some example rosbags: https://github.com/szenergy/szenergy-utility-prog
 ![img1](https://raw.githubusercontent.com/szenergy/szenergy-public-resources/master/img/dataset-animation01.gif)
 
 # MATLAB
+![](img/dataset01matlab.png)
 - https://www.mathworks.com/help/ros/ref/rosbag.html
 - https://github.com/szenergy/szenergy-utility-programs/blob/master/bag_scripts/rosbagdisplay.m
 - https://github.com/szenergy/szenergy-utility-programs/blob/master/bag_scripts/rosbagcamandlidar.m
@@ -25,8 +26,30 @@ Here are some example rosbags: https://github.com/szenergy/szenergy-utility-prog
 - https://github.com/szenergy/szenergy-utility-programs/blob/master/bag_scripts/gpshistogram.py
 
 # Foxglove Studio
-- https://foxglove.dev/download
 - https://foxglove.dev
+- https://foxglove.dev/download
+
+## How to view rosbag data without install? 
+### Download rosbag
+Go to https://jkk-research.github.io/#dataset download a `.bag` and a `.json` foxglove layout. 
+
+![](img/dataset01.png)
+
+Go to https://foxglove.dev and try the online studio or download the app fron Windows / Linux / Mac.
+
+![](img/dataset02.png)
+
+Load the `.bag` with Open local file button.
+
+![](img/dataset03.png)
+
+Go to the second icon (layout) and open the `.json` file
+
+![](img/dataset04.png)
+
+Press play and play aroud the data.
+
+![](img/dataset05.png)
 
 # Plotjuggler
 - https://github.com/facontidavide/PlotJuggler
