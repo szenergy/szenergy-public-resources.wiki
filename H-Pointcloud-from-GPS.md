@@ -65,3 +65,8 @@ rosrun pcl_ros pcd_to_pointcloud 1601641897667842.pcd _frame_id:=map_zala_0 _int
     </node>
 </launch>
 ```
+
+# Megjelenítés
+
+Toolok a megjelenítéshez: https://github.com/szenergy/awesome-lidar#others (CloudCompare, Blender stb)
+
