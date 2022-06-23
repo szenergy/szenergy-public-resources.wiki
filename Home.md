@@ -10,7 +10,8 @@ The wiki is bilingual, if a wiki page is especially english :uk: `[ENG]` or  hun
 - Sensor sets: 
   - [`2021.L`](https://github.com/szenergy/szenergy-public-resources/wiki/H-sensorset2021.L) (current, Lexus rx450h)
   - [`2020.A`](https://github.com/szenergy/szenergy-public-resources/wiki/H-sensorset2020.A) (current, Nissan Leaf)
-  - [`2020.S`](https://github.com/szenergy/szenergy-public-resources/wiki/H-sensorset2020.S) (current, Szenergy)
+  - [`2020.S`](https://github.com/szenergy/szenergy-public-resources/wiki/H-sensorset2020.S) (Szenergy)
+  - [`2020.S`](https://github.com/szenergy/szenergy-public-resources/wiki/H-sensorset2022.S) (current, Szenergy)
   - [`2019.A`](https://github.com/szenergy/szenergy-public-resources/wiki/H-sensorset2019.A) 
   - [`2019.B`](https://github.com/szenergy/szenergy-public-resources/wiki/H-sensorset2019.B)
 
