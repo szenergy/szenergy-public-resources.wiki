@@ -74,3 +74,22 @@ További példák shell scriptként itt: https://github.com/szenergy/demo_shell_
 ## `nmtui`
 ![nmtui](https://user-images.githubusercontent.com/11504709/160778891-0c06e338-405f-43c6-8aac-928af33c057e.png)
 
+
+## desktop icon
+
+``` r
+[Desktop Entry]
+Version=1.0
+Exec=bash -c "source /opt/ros/melodic/setup.bash;source ~/catkin_ws/devel/setup.bash;roslaunch szemission_bringup rviz_tablet_parking.launch"
+Name=parking RVIZ
+GenericName=rviz parking
+Comment=roslaunch stuff
+Icon=/usr/share/icons/Humanity-Dark/status/48/gpm-battery-charged.svg
+Encoding=UTF-8
+Terminal=true
+Type=Application
+Categories=Application;Network;
+```
+
+
+
