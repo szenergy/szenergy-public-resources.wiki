@@ -36,6 +36,8 @@
 /os_cloud_node/imu | `sensor_msgs/Imu` | 100 | Ouster LIDAR
 /os_cloud_node/points| `sensor_msgs/PointCloud2` | 20 | Ouster LIDAR
 /cloud | `sensor_msgs/PointCloud2` | 50 | SICK LIDAR
+/vehicle_status | `autoware_msgs/VehicleStatus` | 20 | CAN adatok
+/ctrl_cmd | `autoware_msgs/ControlCommandStamped` | 20 | Referencia sebesség és kormyánszög
 /scan | `sensor_msgs/LaserScan` | 50 | SICK LIDAR
 /tf | `tf2_msgs/TFMessage` | 500+ | Transform
 
