@@ -6,7 +6,7 @@
 | OS1-64 | `991941001045` | Faulty 🙁 
 | OS1-64-BH | `122213000325` | Leaf right 
 | OS1-128 | `992029000578` |  Szenergy
-| OS1-16| `X` | Drone
+| OS1-16| `991942000230 ` | Drone
 | OS2-64| `992232000252` | Lexus center
 | OS-32| `122227001628` | Lexus left
 | OS-32| `122231000907`| Lexus right
