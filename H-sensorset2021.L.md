@@ -2,7 +2,8 @@
 
 Vehicle: Lexus rx450h 
 
-Szenzorok:
+Sensors:
+
 |Type|Name|Pieces|
 |---|---|---|
 |LIDAR|Ouster OS2-64|1|
