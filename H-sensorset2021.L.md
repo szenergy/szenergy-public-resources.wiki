@@ -1,9 +1,9 @@
 # `2021.L` sensorset
 
-Jármű: Lexus rx450h 
+Vehicle: Lexus rx450h 
 
 Szenzorok:
-|Név|Típus|Db|
+|Type|Name|Pieces|
 |---|---|---|
 |LIDAR|Ouster OS2-64|1|
 |LIDAR|Ouster OS1-32|2|
