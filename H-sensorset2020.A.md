@@ -1,9 +1,10 @@
 # `2020.A` sensorset
 
-Jármű: Nissan Leaf
+Vehicle: Nissan Leaf
 
-Szenzorok:
-|Név|Típus|Db|
+Sensors:
+
+|Type|Name|Pieces|
 |---|---|---|
 |LIDAR|Ouster OS1-64|2|
 |LIDAR|Velodyne VLP16|2|
