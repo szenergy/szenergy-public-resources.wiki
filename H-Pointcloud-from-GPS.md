@@ -78,3 +78,16 @@ Toolok a megjelenítéshez: https://github.com/szenergy/awesome-lidar#others (Cl
 
 ![cloudcompare](https://user-images.githubusercontent.com/11504709/168604505-7151e85b-3d3c-4e74-99f7-2a6f82bccbef.png)
 
+
+``` xml
+<launch>
+    <node pkg="pcl_ros" type="pcd_to_pointcloud" name="spawn_pcd_to_pcl" output="screen" args ="/mnt/c/bag/pcd_zala/egesz_palya_lexus1.pcd" >
+    <param name="frame_id" value="/map" />
+    <param name="latch" value="true" />
+    <!--
+    <remap from="cloud_pcd" to="cloud_in" />-->
+    </node>
+    <node args="697237.0 5285644.0 0.0 0.0 0.0 0.0 map map_gyor_0 50" name="gyor0_tf_publisher" pkg="tf" type="static_transform_publisher"/>
+    <node args="639770.0 5195040.0 0.0 0.0 0.0 0.0 map map_zala_0 50" name="zala0_tf_publisher" pkg="tf" type="static_transform_publisher"/>
+</launch>
+```
