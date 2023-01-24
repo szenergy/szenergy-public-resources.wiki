@@ -24,12 +24,13 @@ Hungarian
 - [LIDAR detekció topicjai](https://github.com/szenergy/szenergy-public-resources/wiki/H-LIDAR-detection)
 
 [Sensor sets](https://github.com/szenergy/szenergy-public-resources/wiki/H-sensorset): 
-- [`2021.L`](https://github.com/szenergy/szenergy-public-resources/wiki/H-sensorset2021.L) (current)
+- [`2022.L`](https://github.com/szenergy/szenergy-public-resources/wiki/H-sensorset2022.L) (current)
+- [`2021.L`](https://github.com/szenergy/szenergy-public-resources/wiki/H-sensorset2021.L)
 - [`2020.A`](https://github.com/szenergy/szenergy-public-resources/wiki/H-sensorset2020.A) (current)
-- [`2020.S`](https://github.com/szenergy/szenergy-public-resources/wiki/H-sensorset2020.S)
-- [`2022.S`](https://github.com/szenergy/szenergy-public-resources/wiki/H-sensorset2022.S) (current)
 - [`2019.A`](https://github.com/szenergy/szenergy-public-resources/wiki/H-sensorset2019.A) 
 - [`2019.B`](https://github.com/szenergy/szenergy-public-resources/wiki/H-sensorset2019.B)
+- [`2022.S`](https://github.com/szenergy/szenergy-public-resources/wiki/H-sensorset2022.S) (current)
+- [`2020.S`](https://github.com/szenergy/szenergy-public-resources/wiki/H-sensorset2020.S)
 
 Further:
 * [Public-resources repo](https://github.com/szenergy/szenergy-public-resources) 
