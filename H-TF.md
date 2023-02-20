@@ -31,3 +31,10 @@ rosrun tf static_transform_publisher 1.769 0.58 1.278 3.1415926535 0.0 0.0 /base
 ``` 
 
 Példa a statikus transzform launch fájlra: [tf_nissanleaf_statictf.launch](https://github.com/szenergy/nissan_leaf_ros/blob/master/nissan_bringup/launch/tf_setup/tf_nissanleaf_statictf.launch)
+
+
+# Konvenciók
+![](https://raw.githubusercontent.com/sze-info/arj/main/docs/transzformaciok/right_hand_rule01.svg)
+![](https://raw.githubusercontent.com/sze-info/arj/main/docs/transzformaciok/vehicle_axes01.svg)
+
+
