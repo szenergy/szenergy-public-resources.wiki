@@ -53,3 +53,9 @@ roslaunch lgsvl_nissanleaf_ros parking_challange.launch
 source ~/autoware.ai/install/setup.bash
 roslaunch lgsvl_nissanleaf_ros parking_challange_odom.launch
 ```
+* Twistgate indítása:
+```
+roslaunch lgsvl_nissanleaf_ros twist_gate_szemission.launch
+```
+
+
