@@ -13,3 +13,10 @@ sudo service docker start
 ```
 
 https://github.com/autowarefoundation/autoware/tree/main/ansible/roles/docker_engine#manual-installation
+
+``` r
+export RCUTILS_COLORIZED_OUTPUT=1 
+```
+![RCUTILS_COLORIZED_OUTPUT](https://github.com/szenergy/szenergy-public-resources/assets/11504709/a71a5d37-d49b-4508-93db-2e74a3c24365)
+
+
