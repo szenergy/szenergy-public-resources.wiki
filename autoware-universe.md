@@ -11,6 +11,12 @@ source ~/autoware/install/setup.bash
 ros2 launch autoware_launch e2e_simulator.launch.xml vehicle_model:=sample_vehicle sensor_model:=awsim_sensor_kit map_path:=/home/aw/autoware_map/nishishinjuku_autoware_map/
 ```
 
+``` r
+source ~/autoware/install/setup.bash
+ros2 launch autoware_launch e2e_simulator.launch.xml vehicle_model:=sample_vehicle sensor_model:=awsim_sensor_kit map_path:=/home/gamma/autoware_map/nishishinjuku_autoware_map/
+```
+
+
 ## WSL 
 
 WSL does not have systemd. I have Windows 10, but I don’t think it is different in Windows 11.
