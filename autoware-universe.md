@@ -19,6 +19,7 @@ ros2 launch autoware_launch e2e_simulator.launch.xml vehicle_model:=sample_vehic
 ``` r
 source ~/autoware/install/setup.bash
 ros2 launch autoware_launch planning_simulator.launch.xml vehicle_model:=lexus3_vehicle sensor_model:=lexus3_sensor_kit sensor_kit:=lexus3_sensor_kit_description map_path:=/home/dev/autoware_map/nishishinjuku_autoware_map/
+ros2 launch autoware_launch planning_simulator.launch.xml vehicle_model:=lexus3_vehicle sensor_model:=lexus3_sensor_kit sensor_kit:=lexus3_sensor_kit_description map_path:=/home/dev/autoware_map/gyor_campus/ 
 ```
 
 
