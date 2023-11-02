@@ -1,0 +1,25 @@
+# Repo used
+https://github.com/dusty-nv/jetson-containers/
+
+## Commands
+
+``` bash
+sudo apt-get update && sudo apt-get install git python3-pip
+```
+
+``` bash
+git clone --depth=1 https://github.com/dusty-nv/jetson-containers
+```
+``` bash
+cd jetson-containers
+```
+
+``` bash
+pip3 install -r requirements.txt
+```
+
+### Run
+
+``` bash
+sudo docker run --runtime nvidia -it --rm --network=host dustynv/ros:humble-desktop-l4t-r32.7.1
+```
