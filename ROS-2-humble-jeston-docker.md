@@ -28,5 +28,11 @@ sudo docker run --runtime nvidia -it --rm --network=host dustynv/ros:humble-desk
 ``` bash
 sudo docker run --runtime nvidia -it --rm --network=host dustynv/ros:humble-ros-base-l4t-r35.3.1
 ```
+### Mount dir
+
+``` bash
+sudo docker run --runtime nvidia -it --rm -v /home/nvidia/:/test_dir --network=host dustynv/ros:humble-desktop-l4t-r32.7.1 
+```
+
 
 https://hub.docker.com/r/dustynv/ros
