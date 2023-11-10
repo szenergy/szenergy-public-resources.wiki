@@ -39,3 +39,6 @@ sudo docker run --runtime nvidia -it --rm -v /home/nvidia/:/test_dir --network=h
 
 
 https://hub.docker.com/r/dustynv/ros
+
+
+<img src="https://github.com/szenergy/szenergy-public-resources/assets/11504709/0bee08b0-37e9-4a22-9bb9-da86c677ab76" width="80%" />
