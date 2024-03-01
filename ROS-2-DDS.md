@@ -29,6 +29,17 @@ export CYCLONEDDS_URI=/home/<user>/cyclone_profile.xml
             </Peers>
             <ParticipantIndex>auto</ParticipantIndex>
         </Discovery>
+
+       <Domain id="any">
+         <SharedMemory>
+            <Enable>true</Enable>
+            <SubQueueCapacity>256</SubQueueCapacity>
+            <SubHistoryRequest>16</SubHistoryRequest>
+            <PubHistoryCapacity>16</PubHistoryCapacity>
+            <LogLevel>info</LogLevel>
+         </SharedMemory>
+       </Domain>
+
         <!--
         <Tracing>
             <Verbosity>config</Verbosity>
