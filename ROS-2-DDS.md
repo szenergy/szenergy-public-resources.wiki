@@ -23,8 +23,12 @@ export CYCLONEDDS_URI=/home/<user>/cyclone_profile.xml
 
         <Discovery>
             <Peers>
-                <Peer address="10.8.0.10"/>
-                <Peer address="10.8.0.11"/>
+                <Peer address="10.8.0.10"/> <!-- lexus.opn -->
+                <Peer address="10.8.0.11"/> <!-- teleopstation.opn -->
+                <Peer address="10.8.0.12"/> <!-- nisssan -->
+                <Peer address="10.8.0.15"/> <!-- lexus-bme.ovpn -->
+                <Peer address="10.8.0.17"/> <!-- gamma-rover.ovpn -->
+                <Peer address="10.8.0.18"/> <!-- gamma-station.ovpn -->
                 <Peer address="10.8.0.1"/>
             </Peers>
             <ParticipantIndex>auto</ParticipantIndex>
@@ -61,10 +65,22 @@ export CYCLONEDDS_URI=/home/<user>/cyclone_profile.xml
                 <initialPeersList>
                     <locator>
                         <udpv4>
-                            <address>10.8.0.10</address>
+                            <address>10.8.0.10</address> <!-- lexus.opn -->
                         </udpv4>
                         <udpv4>
-                            <address>10.8.0.11</address>
+                            <address>10.8.0.11</address> <!-- teleopstation.opn -->
+                        </udpv4>
+                        <udpv4>
+                            <address>10.8.0.12</address> <!-- nissan -->
+                        </udpv4>
+                        <udpv4>
+                            <address>10.8.0.15</address> <!-- lexus-bme.ovpn -->
+                        </udpv4>
+                        <udpv4>
+                            <address>10.8.0.17</address> <!-- gamma-rover.ovpn -->
+                        </udpv4>
+                        <udpv4>
+                            <address>10.8.0.18</address> <!-- gamma-station.ovpn -->
                         </udpv4>
                     </locator>
                 </initialPeersList>
