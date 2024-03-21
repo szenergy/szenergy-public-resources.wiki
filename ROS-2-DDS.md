@@ -89,3 +89,14 @@ export CYCLONEDDS_URI=/home/<user>/cyclone_profile.xml
     </participant>
 </profiles>
 ```
+
+``` r
+sudo apt install openvpn
+```
+``` r
+/etc/default/openvpn  ## autostart
+```
+
+``` bash
+sudo systemctl enable openvpn
+```
