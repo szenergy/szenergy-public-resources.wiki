@@ -100,3 +100,7 @@ sudo apt install openvpn
 ``` bash
 sudo systemctl enable openvpn
 ```
+``` bash
+systemctl status openvpn
+```
+
