@@ -103,4 +103,6 @@ sudo systemctl enable openvpn
 ``` bash
 systemctl status openvpn
 ```
-
+``` r
+systemctl restart openvpn
+```
