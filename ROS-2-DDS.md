@@ -106,3 +106,13 @@ systemctl status openvpn
 ``` r
 systemctl restart openvpn
 ```
+
+``` bash
+ros2 daemon status
+```
+``` bash
+ros2 daemon start
+```
+``` bash
+ros2 daemon stop
+```
