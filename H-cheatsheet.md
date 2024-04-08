@@ -22,7 +22,7 @@ cd ~; rm .bash_aliases; wget https://raw.githubusercontent.com/jkk-research/jkk_
 $ cat ~/.bash_aliases
 ``` 
 ``` r
-# some more ls aliases
+# some more aliases
 alias r2='source ~/ros2_ws/install/setup.bash'
 alias aw='source ~/autoware/install/setup.bash'
 alias r1='screen -mdS roscore1 bash -c 'roscore''
