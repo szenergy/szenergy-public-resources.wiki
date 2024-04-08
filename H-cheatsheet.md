@@ -8,6 +8,25 @@ Hálózatba kötött gépek közötti másolás, pl a jetsonról a saját gépü
 rsync -avzh --progress nvidia@192.168.1.5:/mnt/storage_1tb/2021-07-02/ /mnt/c/bag/2021-07-02/
 ```
 
+
+## `aliases`
+
+``` r 
+cd ~; rm .bash_aliases; wget https://raw.githubusercontent.com/jkk-research/jkk_utils/ros2/.bash_aliases
+```
+
+``` r
+$ cat ~/.bash_aliases
+``` 
+``` r
+# some more ls aliases
+alias r2='source ~/ros2_ws/install/setup.bash'
+alias aw='source ~/autoware/install/setup.bash'
+alias r1='screen -mdS roscore1 bash -c 'roscore''
+``` 
+
+
+
 ## `rosbag record`
 
 [Wiki](http://wiki.ros.org/rosbag/Commandline#rosbag_record)
