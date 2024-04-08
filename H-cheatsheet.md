@@ -1,5 +1,8 @@
 # Cheatsheet
 
+> [!IMPORTANT]  
+> Cheat sheets 
+
 ## `rsync`
 
 Hálózatba kötött gépek közötti másolás, pl a jetsonról a saját gépünk `/mnt/c/bag/` mappájába történő másolás progress-barral:
