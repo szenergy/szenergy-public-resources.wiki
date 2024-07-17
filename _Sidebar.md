@@ -15,7 +15,7 @@ English
 Hungarian
 - [Topics](https://github.com/szenergy/szenergy-public-resources/wiki/H-topics) 
 - [Transforms, frames](https://github.com/szenergy/szenergy-public-resources/wiki/H-TF)
-- [Cheatsheet](https://github.com/szenergy/szenergy-public-resources/wiki/H-cheatsheet)
+- [Cheatsheet](https://github.com/szenergy/szenergy-public-resources/wiki/H-cheatsheet) 🔥
 - [Boot, systemd](https://github.com/szenergy/szenergy-public-resources/wiki/H-Boot-auto-start-systemd-vel)
 - [Diagnostics](https://github.com/szenergy/szenergy-public-resources/wiki/H-Diagnosztika)
 - [NDT basics](https://github.com/szenergy/szenergy-public-resources/wiki/H-NDT-Kisokos)
