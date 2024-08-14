@@ -116,3 +116,6 @@ ros2 daemon start
 ``` bash
 ros2 daemon stop
 ```
+``` bash 
+echo $RMW_IMPLEMENTATION
+```
