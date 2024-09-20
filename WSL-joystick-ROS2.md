@@ -1,3 +1,17 @@
+# Easy way
+
+> [!Caution]  
+> Foxglove extension is the **easy** way.
+
+Download `foxe` extension file for Foxglove Studio, drag and drop `foxglove-joystick` extension.
+
+- [github.com/joshnewans/foxglove-joystick/releases](https://github.com/joshnewans/foxglove-joystick/releases)
+- [github.com/joshnewans/foxglove-joystick](https://github.com/joshnewans/foxglove-joystick)
+
+![](https://sze-info.github.io/ajr/onallo/joy1.gif)
+
+
+# Alternative way
 
 > [!IMPORTANT]  
 > Reboot is needed during the process 2X
