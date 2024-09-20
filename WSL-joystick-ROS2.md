@@ -58,8 +58,10 @@ he@JKK46:~$ ls -l /dev/bus/usb/001/002
  crw-rw-r-- 1 root root 189, 1 Sep 20 08:53 /dev/bus/usb/001/002
 ```
 
+Add `-a` for automatic mount to WSL.
+
 ```powershell
-PS C:\Users\he> usbipd attach --wsl --busid 1-7
+PS C:\Users\he> usbipd attach --wsl --busid 1-7 -a
 usbipd: info: Using WSL distribution 'Ubuntu' to attach; the device will be available in all WSL 2 distributions.
 usbipd: info: Using IP address 172.17.80.1 to reach the host.
 ```
