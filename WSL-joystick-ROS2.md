@@ -67,5 +67,8 @@ sudo chmod a+rw /dev/bus/usb/001/002
 sudo apt install ros-humble-joy
 ```
 
+```powershell
+ros2 run joy joy_node --ros-args -p device_name:=/dev/bus/usb/001/002
+```
 
 ![](https://raw.githubusercontent.com/szenergy/szenergy-utility-programs/refs/heads/master/udp_joystick_ros/img/joy01.svg)
