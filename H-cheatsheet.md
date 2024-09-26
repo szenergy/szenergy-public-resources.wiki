@@ -116,5 +116,10 @@ Type=Application
 Categories=Application;Network;
 ```
 
-
+# WLS issues
+if rqt does not work try to edit:
+```
+code ~/.config/ros.org/rqt_gui.ini
+```
+https://answers.ros.org/question/251876/cant-run-rqt-after-removing-plugin-package/
 
