@@ -14,6 +14,8 @@ Tegyük fel, hogy a `my@laptop` laptopról szeretnénk bejekelentkezni az `nvidi
     my@laptop:~$ ssh nvidia@192.168.1.5 mkdir -p .ssh
 ```
 
+
+
 3. Fűzzük az új publikus kulcsot a `nvidia@192.168.1.5:.ssh/authorized_keys`-hez (megint kéri az nividia jelszót)
 ```c
     my@laptop:~$ cat .ssh/id_rsa.pub | ssh nvidia@192.168.1.5 'cat >> .ssh/authorized_keys'
@@ -22,4 +24,18 @@ Tegyük fel, hogy a `my@laptop` laptopról szeretnénk bejekelentkezni az `nvidi
 4. Innentől már nem fog többet jelszót kérni:
 ```c
     my@laptop:~$ ssh nvidia@192.168.1.5
+```
+
+## Windows
+
+Windowson PowerShellből meglepően hasonló a helyzet:
+
+```powershell
+PS C:\Users\he> ssh wheeltec@192.168.0.100 mkdir -p .ssh
+wheeltec@192.168.0.100's password:
+
+PS C:\Users\he> cat .ssh/id_rsa.pub | ssh wheeltec@192.168.0.100 'cat >> .ssh/authorized_keys'
+wheeltec@192.168.0.100's password:
+
+PS C:\Users\he> ssh wheeltec@192.168.0.100
 ```
