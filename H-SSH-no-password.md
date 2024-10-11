@@ -38,4 +38,7 @@ PS C:\Users\he> cat .ssh/id_rsa.pub | ssh wheeltec@192.168.0.100 'cat >> .ssh/au
 wheeltec@192.168.0.100's password:
 
 PS C:\Users\he> ssh wheeltec@192.168.0.100
+
+PS C:\Users\he\.ssh> ls
+known_hosts
 ```
