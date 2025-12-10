@@ -1,6 +1,6 @@
 Autoware Universe
 
-![image](https://github.com/szenergy/szenergy-public-resources/assets/52172620/d72646d7-6add-4c1a-872c-c9386edf5aa6)
+![image](https://jkk-research.github.io/assets/images_common/aw_sze05.png)
 
 
 https://autowarefoundation.github.io/autoware-documentation/main/installation/additional-settings-for-developers/

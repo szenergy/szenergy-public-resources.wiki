@@ -34,3 +34,5 @@ The wiki is bilingual, if a wiki page is especially english :uk: `[ENG]` or  hun
 
 ![img2](img/rviz02.gif)
 
+![img3](https://jkk-research.github.io/assets/images_common/aw_sze04.png)
+

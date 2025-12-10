@@ -30,7 +30,8 @@ Hungarian
 - [LIDAR detekció topicjai](https://github.com/szenergy/szenergy-public-resources/wiki/H-LIDAR-detection)
 
 [Sensor sets](https://github.com/szenergy/szenergy-public-resources/wiki/H-sensorset): 
-- [`2022.L`](https://github.com/szenergy/szenergy-public-resources/wiki/H-sensorset2022.L) (current)
+- [`2025.L`](https://github.com/szenergy/szenergy-public-resources/wiki/H-sensorset2025.L) (current)
+- [`2022.L`](https://github.com/szenergy/szenergy-public-resources/wiki/H-sensorset2022.L)
 - [`2021.L`](https://github.com/szenergy/szenergy-public-resources/wiki/H-sensorset2021.L)
 - [`2020.A`](https://github.com/szenergy/szenergy-public-resources/wiki/H-sensorset2020.A) (current)
 - [`2019.A`](https://github.com/szenergy/szenergy-public-resources/wiki/H-sensorset2019.A) 
