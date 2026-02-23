@@ -13,7 +13,7 @@ Sensors:
 |LIDAR|Ouster OS1-32|2|
 |Camera|TIER IV C2|2|
 |Camera|Stereolabs ZED2i |1|
-|GPS|SwiftNav Duro Inertial|2|
+|GPS|Novatel pwrpak7|1|
 |RADAR|Bosch Gen5 radar belt|5|
 
 
