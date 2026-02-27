@@ -1,0 +1,48 @@
+ROS 2 + Valve Steam Deck
+
+2 option:
+- Ubuntu dual boot 
+- Arch linux
+
+<img width="1122" height="703" alt="image" src="https://github.com/user-attachments/assets/1aa39c15-72ac-4181-814d-fa968bbbc886" />
+
+
+# 1st option: Ubuntu dual boot 
+
+What is known to be working is `24.04`+`Jazzy`
+
+## Install
+```bash
+sudo apt install ros-jazzy-joy ros-jazzy-teleop-twist-joy
+```
+```bash
+deck@u24:~$ ls /dev/input/by-id/
+usb-17ef_Lenovo_USB_Receiver-event-if02
+usb-17ef_Lenovo_USB_Receiver-event-kbd
+usb-17ef_Lenovo_USB_Receiver-if01-event-mouse
+usb-17ef_Lenovo_USB_Receiver-if01-mouse
+usb-Valve_Software_Steam_Deck_Controller_MEDA33302CF4-event-if02
+usb-Valve_Software_Steam_Deck_Controller_MEDA33302CF4-event-kbd
+usb-Valve_Software_Steam_Deck_Controller_MEDA33302CF4-if01-event-mouse
+usb-Valve_Software_Steam_Deck_Controller_MEDA33302CF4-if01-mouse
+usb-Valve_Software_Steam_Deck_Controller_MEDA33302CF4-if02-event-joystick
+usb-Valve_Software_Steam_Deck_Controller_MEDA33302CF4-if02-joystick
+```
+
+## Run
+
+```bash
+ros2 run joy joy_node --ros-args -p dev:=/dev/input/by-id/usb-Valve_Software_Steam_Deck_Controller_MEDA33302CF4-if02-event-joystick
+```
+or with autorepeat
+
+```bash
+ros2 run joy joy_node --ros-args -p dev:=/dev/input/by-id/usb-Valve_Software_Steam_Deck_Controller_MEDA33302CF4-if02-event-joystick -p deadzone:=0.1 -p autorepeat_rate:=20.0
+```
+todo
+
+# 2nd option: Arch linux
+
+[pixi.prefix.dev/latest/tutorials/ros2/](https://pixi.prefix.dev/latest/tutorials/ros2/)
+
+todo
