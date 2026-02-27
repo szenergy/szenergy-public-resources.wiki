@@ -11,6 +11,7 @@ English
 - [`ROS 2` humble jeston docker](https://github.com/szenergy/szenergy-public-resources/wiki/ROS-2-humble-jeston-docker)
 - [`ROS 2` DDS](https://github.com/szenergy/szenergy-public-resources/wiki/ROS-2-DDS)
 - [`ROS 2` joystick WSL](https://github.com/szenergy/szenergy-public-resources/wiki/WSL-joystick-ROS2)
+- [`ROS 2` steam deck](https://github.com/szenergy/szenergy-public-resources/wiki/ROS-2---Steam-Deck)
 
 
 Hungarian
