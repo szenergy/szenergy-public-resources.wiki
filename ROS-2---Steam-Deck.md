@@ -1,8 +1,8 @@
 ROS 2 + Valve Steam Deck
 
-2 option:
-- Ubuntu dual boot 
-- Arch linux
+2 options:
+- [Ubuntu dual boot](#1st-option-ubuntu-dual-boot)
+- [Arch linux](#2nd-option-arch-linux)
 
 <img width="1122" height="703" alt="image" src="https://github.com/user-attachments/assets/1aa39c15-72ac-4181-814d-fa968bbbc886" />
 
