@@ -39,6 +39,9 @@ or with autorepeat
 ```bash
 ros2 run joy joy_node --ros-args -p dev:=/dev/input/by-id/usb-Valve_Software_Steam_Deck_Controller_MEDA33302CF4-if02-event-joystick -p deadzone:=0.1 -p autorepeat_rate:=20.0
 ```
+
+Further: [github.com/jkk-research/jkk_utils/tree/ros2/steam_deck_jkk](https://github.com/jkk-research/jkk_utils/tree/ros2/steam_deck_jkk)
+
 todo
 
 # 2nd option: Arch linux
@@ -46,3 +49,10 @@ todo
 [pixi.prefix.dev/latest/tutorials/ros2/](https://pixi.prefix.dev/latest/tutorials/ros2/)
 
 todo
+
+
+# Further
+
+todo
+<img src="https://raw.githubusercontent.com/jkk-research/jkk_utils/refs/heads/ros2/steam_deck_jkk/img/steamdeck01.svg" alt="Steam Deck" width="400"/>
+
