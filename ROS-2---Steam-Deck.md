@@ -40,6 +40,9 @@ or with autorepeat
 ros2 run joy joy_node --ros-args -p dev:=/dev/input/by-id/usb-Valve_Software_Steam_Deck_Controller_MEDA33302CF4-if02-event-joystick -p deadzone:=0.1 -p autorepeat_rate:=20.0
 ```
 
+<img width="752" height="465" alt="image" src="https://github.com/user-attachments/assets/07b51779-d734-4d38-8cfd-9750a4d2e9b6" />
+
+
 Further: [github.com/jkk-research/jkk_utils/tree/ros2/steam_deck_jkk](https://github.com/jkk-research/jkk_utils/tree/ros2/steam_deck_jkk)
 
 todo
